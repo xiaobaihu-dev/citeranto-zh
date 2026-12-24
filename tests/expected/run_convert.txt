@@ -1,0 +1,58 @@
+z.docx to-endnote: exit 3; z_EndNote_import.xml, z_EndNote_report.txt
+    文档：z.docx
+    已写出：z_EndNote_import.xml（3 篇文献：Book 1, Journal Article 1, Web Page 1）
+    下一步：1. EndNote：File > Import > File；选这个文件；Import Option 选“EndNote generated XML”；Duplicates 选“Import All”。
+z.docx to-endnote lib.xml: exit 0; z_EndNote.docx
+    {see \Rivera, 2021 #300@12}
+    {Lindqvist, 2019 #301;, 2024 #302}
+    在库中找到：3 / 3（导入标记 3 条）
+      全部一致。
+z.docx to-mendeley: exit 0; z_Mendeley.docx, z_Mendeley_import.xml, z_Mendeley_report.txt
+    mendeley-cite: Rivera 2021 "Paper clips in Example drawers", p. 12
+    mendeley-cite: Lindqvist 2019 "A short guide to paper sizes"; Test Stationers 2024 "Test sticker catalogue"
+    已写出：z_Mendeley.docx（2 条 Mendeley Cite 引文）
+    已写出：z_Mendeley_import.xml（3 篇文献，没有链接到 Mendeley 库；EndNote XML 格式：Book 1, Journal Article 1, Web Page 1）
+z.docx to-word: exit 0; z_Word.docx, z_Word_report.txt
+    word: Rivera 2021 "Paper clips in Example drawers", p. 12
+    word: Lindqvist 2019 "A short guide to paper sizes"; Test Stationers 2024 "Test sticker catalogue"
+    下一步：在 Word 中打开 z_Word.docx。引用 > 样式：选择样式；Word 随即排版其中的每条引文和参考文献表（如果已选中该样式，按 Ctrl+A 再按 F9 更新）。这些文献在 引用 > 管理源（当前列表）中；把它们复制到那里的主列表，在其他文档中也能引用。
+e.docx to-zotero --tags: exit 0; e_Zotero.docx, e_Zotero_import.json, e_Zotero_report.txt
+    zotero: Rivera 2021 "Paper clips in old drawers"
+    zotero: Lindqvist 2019 "A short guide to paper sizes"
+e.docx to-mendeley: exit 0; e_Mendeley.docx, e_Mendeley_import.xml, e_Mendeley_report.txt
+    mendeley-cite: Rivera 2021 "Paper clips in old drawers"
+    mendeley-cite: Lindqvist 2019 "A short guide to paper sizes"
+e.docx to-word: exit 0; e_Word.docx, e_Word_report.txt
+    word: Rivera 2021 "Paper clips in old drawers"
+    word: Lindqvist 2019 "A short guide to paper sizes"
+m.docx to-zotero: exit 0; m_Zotero.docx, m_Zotero_import.json, m_Zotero_report.txt
+    zotero: Rivera 2021 "Paper clips in Example drawers"; Lindqvist 2019 "A short guide to paper sizes"
+m.docx to-endnote: exit 3; m_EndNote_import.xml, m_EndNote_report.txt
+m.docx to-word: exit 0; m_Word.docx, m_Word_report.txt
+    word: Rivera 2021 "Paper clips in Example drawers"; Lindqvist 2019 "A short guide to paper sizes"
+c.docx to-zotero --tags: exit 0; c_Zotero.docx, c_Zotero_import.json, c_Zotero_report.txt, c_Zotero_tags.js
+    zotero: Lindqvist 2019 "A short guide to paper sizes"
+c.docx to-endnote: exit 3; c_EndNote_import.xml, c_EndNote_report.txt
+c.docx to-mendeley: exit 0; c_Mendeley.docx, c_Mendeley_import.xml, c_Mendeley_report.txt
+    mendeley-cite: Lindqvist 2019 "A short guide to paper sizes"
+c.docx to-word: exit 0; c_Word.docx, c_Word_report.txt
+    word: Lindqvist 2019 "A short guide to paper sizes"
+z_Word.docx to-zotero: exit 0; z_Word_Zotero.docx, z_Word_Zotero_import.json, z_Word_Zotero_report.txt
+    zotero: Rivera 2021 "Paper clips in Example drawers", p. 12
+    zotero: Lindqvist 2019 "A short guide to paper sizes"; Test Stationers 2024 "Test sticker catalogue"
+z_Word.docx to-endnote: exit 3; z_Word_EndNote_import.xml, z_Word_EndNote_report.txt
+z_Word.docx to-mendeley: exit 0; z_Word_Mendeley.docx, z_Word_Mendeley_import.xml, z_Word_Mendeley_report.txt
+    mendeley-cite: Rivera 2021 "Paper clips in Example drawers", p. 12
+    mendeley-cite: Lindqvist 2019 "A short guide to paper sizes"; Test Stationers 2024 "Test sticker catalogue"
+z.docx inspect: exit 0; no files
+z.docx compare z_Word.docx: exit 0; z_compare.txt
+    正文中的引文：A 有 2 条，B 有 2 条。
+--help: 用法：citeranto [-h] [--version] command ... 在文献管理软件之间转移 Word 引文。 位置参数: command to-endnote Zotero、Mendeley、Citavi 或 Word 引文 -> EndNote to-zotero EndNote、Mendeley、Citavi 或 Word 引文 -> Zotero to-mendeley Zotero、EndNote、Mendeley Desktop、Citavi 或 Word 引文 -> Mendeley Cite to-word Zotero、EndNote、Mendeley 或 Citavi 引文 -> Word 自带引文（引用 > 插入引文） inspect 显示 Word 文件中的引文和文献；不做任何修改 compare 比较两个 Word 文件的参考文献表和引文 选项: -h, --help 显示此帮助并退出 --version 显示版本号并退出 不带参数运行会打开窗口（或用 --console 逐步提问）。某个命令的帮助：citeranto_zh.py to-endnote --help
+--version: Citeranto <version>
+no text addresses the reader directly: True
+window notes wrapped: 33, words cut: none
+    相邻、之间只有空格的 Word 自带引文，如“(Smith, 2020) (Lee,
+    2019)”。勾选时合成一条含多个文献的引文“(Smith, 2020; Lee,
+    2019)”，与其他文献管理软件保存这种引文的方式一致；“转成 Word
+    自带引文”会拆开一个 Word 引文容纳不下的引文，这里会把它重新
+    合成一条。不勾选则保持分开。

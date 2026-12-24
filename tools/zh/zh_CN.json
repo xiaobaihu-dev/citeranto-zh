@@ -1,0 +1,2897 @@
+{
+ "data_names": [
+  "CITAVI_SKIP",
+  "CITAVI_TYPES",
+  "CSL_TO_EN",
+  "DATE_IS_ACCESSED",
+  "EN_ALSO_OK",
+  "EN_FIELD_NAME",
+  "EN_REVERSE",
+  "EN_REVERSE_FIRST",
+  "EN_SPEC",
+  "EN_SPEC_GENERIC",
+  "EN_TO_CSL",
+  "EN_TYPES",
+  "EN_TYPE_NUM",
+  "KEPT_HEAD",
+  "KIND_OF",
+  "LABEL_ABBR",
+  "MANAGER_NAME",
+  "MENDELEY_ADDIN",
+  "MENDELEY_AS",
+  "MENDELEY_CSL_OF_EN",
+  "MENDELEY_LIMITS",
+  "MENDELEY_STYLE",
+  "NO_DATE_FIELD",
+  "ROLE_LABEL",
+  "WORD_AUTHOR_ROLE",
+  "WORD_CONTAINER",
+  "WORD_CONTAINER_OUT",
+  "WORD_PUBLISHER_OUT",
+  "WORD_ROLES",
+  "WORD_ROLES_OUT",
+  "WORD_SOURCE_TYPES",
+  "WORD_STYLE",
+  "WORD_TYPE_NAMES",
+  "WORD_TYPE_OUT",
+  "WORD_VAR_NAMES",
+  "XML_HEAD",
+  "ZOTERO_VARS"
+ ],
+ "texts": [
+  {
+   "en": "Book Section",
+   "zh": null
+  },
+  {
+   "en": "Conference Proceedings",
+   "zh": null
+  },
+  {
+   "en": "Journal Article",
+   "zh": null
+  },
+  {
+   "en": "Edited Book",
+   "zh": null
+  },
+  {
+   "en": "Conference Paper",
+   "zh": null
+  },
+  {
+   "en": "note",
+   "zh": null
+  },
+  {
+   "en": "publisher: %s",
+   "zh": null
+  },
+  {
+   "en": "issued: %s",
+   "zh": null
+  },
+  {
+   "en": "type: %s",
+   "zh": null
+  },
+  {
+   "en": "title: %s",
+   "zh": null
+  },
+  {
+   "en": "Press release",
+   "zh": null
+  },
+  {
+   "en": "%sReference Type: %s",
+   "zh": null
+  },
+  {
+   "en": "Cannot open %s. Is it open in another program, or still being synced by OneDrive?",
+   "zh": "无法打开 %s。它是否正被其他程序占用，或仍在被 OneDrive 同步？"
+  },
+  {
+   "en": "Cannot open %s (%s).",
+   "zh": "无法打开 %s（%s）。"
+  },
+  {
+   "en": "  Note: the file is not UTF-8; reading it as Windows-1252. If references fail to match, export as XML instead.",
+   "zh": "  注：此文件不是 UTF-8 编码，已按 Windows-1252 读取。若文献对不上，请改为导出 XML。"
+  },
+  {
+   "en": "%s is not a complete XML file (%s). Export it from EndNote again.",
+   "zh": "%s 不是完整的 XML 文件（%s）。请从 EndNote 重新导出。"
+  },
+  {
+   "en": "%s is not a CSL JSON file (%s). In Zotero: File > Export Library (or right-click a collection > Export Collection), format \"CSL JSON\".",
+   "zh": "%s 不是 CSL JSON 文件（%s）。在 Zotero 中：文件 > 导出文献库…（或右键点分类 > 导出…），格式选“CSL JSON”。"
+  },
+  {
+   "en": "%s does not look like a CSL JSON export from Zotero.",
+   "zh": "%s 不像是 Zotero 导出的 CSL JSON 文件。"
+  },
+  {
+   "en": "%s is not a .docx file. Files saved as .doc, .rtf or with a password cannot be read. In Word: File > Save As > \"Word Document (.docx)\", without a password.",
+   "zh": "%s 不是 .docx 文件。.doc、.rtf 格式或有密码的文件无法读取。在 Word 中：文件 > 另存为 >“Word 文档 (*.docx)”，不设密码。"
+  },
+  {
+   "en": "%s is damaged or is not a .docx file.",
+   "zh": "%s 已损坏，或不是 .docx 文件。"
+  },
+  {
+   "en": "%s has no main document part; it may be damaged.",
+   "zh": "%s 没有正文部分，可能已损坏。"
+  },
+  {
+   "en": "%s is saved as \"Strict Open XML\". In Word: File > Save As > \"Word Document (.docx)\".",
+   "zh": "%s 保存为“Strict Open XML”格式。在 Word 中：文件 > 另存为 >“Word 文档 (*.docx)”。"
+  },
+  {
+   "en": "%s was not written in the usual Word format (no \"w\" namespace). Open it in Word and save it again.",
+   "zh": "%s 不是 Word 的常规格式（没有“w”命名空间）。请在 Word 中打开并重新保存。"
+  },
+  {
+   "en": "The new file cannot replace the original.",
+   "zh": "新文件无法替换原文件。"
+  },
+  {
+   "en": "The new file did not read back correctly; nothing was written.",
+   "zh": "新文件读回时出错；未写出任何文件。"
+  },
+  {
+   "en": "The new file is damaged; nothing was written.",
+   "zh": "新文件已损坏；未写出任何文件。"
+  },
+  {
+   "en": "Cannot write %s. Is a file of that name open in Word?",
+   "zh": "无法写出 %s。同名文件是否正在 Word 中打开？"
+  },
+  {
+   "en": "MENDELEY CITATION",
+   "zh": null
+  },
+  {
+   "en": "MENDELEY BIBLIOGRAPHY",
+   "zh": null
+  },
+  {
+   "en": "ReadCube Papers",
+   "zh": null
+  },
+  {
+   "en": "(no title)",
+   "zh": "（无标题）"
+  },
+  {
+   "en": "Special issue: ",
+   "zh": null
+  },
+  {
+   "en": "Article number: ",
+   "zh": null
+  },
+  {
+   "en": "Citavi reference type: ",
+   "zh": null
+  },
+  {
+   "en": "A deleted citation is still kept as a tracked change in %s. In Word, accept or reject all changes (Review > Accept), save, and run again.",
+   "zh": "%s 中有一条已删除的引文仍作为修订保留。在 Word 中接受或拒绝所有修订（审阅 > 接受），保存后再运行。"
+  },
+  {
+   "en": "A citation field in %s is damaged (it has no end). Open the document in Word, press Alt+F9 twice, save, and run again.",
+   "zh": "%s 中有一个引文域已损坏（没有结尾）。在 Word 中打开文档，按两次 Alt+F9，保存后再运行。"
+  },
+  {
+   "en": "The document contains a Zotero citation that was never finished (ZOTERO_TEMP). Likely reason: Word or Zotero was closed, or the Zotero plugin stopped, while the citation was being inserted. What to do: open the document in Word, click Zotero > Refresh (or delete that citation and insert it again), save, and run again.",
+   "zh": "文档中有一条未完成的 Zotero 引文（ZOTERO_TEMP）。可能的原因：插入引文时 Word 或 Zotero 被关闭，或 Zotero 插件停止了。做法：在 Word 中打开文档，点 Zotero > Refresh（或删除这条引文后重新插入），保存后再运行。"
+  },
+  {
+   "en": "%s: the citation data cannot be read.",
+   "zh": "%s：无法读取引文数据。"
+  },
+  {
+   "en": "%s: this citation was damaged by Word's \"All Caps\" formatting. In Word, on the computer whose Zotero inserted it, click Zotero > Refresh, save, and run again.",
+   "zh": "%s：这条引文被 Word 的“全部大写”格式损坏。请在插入它的那台电脑的 Word 中点 Zotero > Refresh，保存后再运行。"
+  },
+  {
+   "en": "%s: the citation lists no references.",
+   "zh": "%s：引文中没有文献。"
+  },
+  {
+   "en": "Citation in %s",
+   "zh": "%s中的引文"
+  },
+  {
+   "en": "the text",
+   "zh": "正文"
+  },
+  {
+   "en": "%s has no readable citation data (very old Zotero format?). In Word, click Zotero > Refresh, save, and run again.",
+   "zh": "%s没有可读的引文数据（很旧的 Zotero 格式？）。在 Word 中点 Zotero > Refresh，保存后再运行。"
+  },
+  {
+   "en": "A Mendeley Cite citation in %s cannot be decoded.",
+   "zh": "%s 中有一条 Mendeley Cite 引文无法解码。"
+  },
+  {
+   "en": "Mendeley Cite citation",
+   "zh": "Mendeley Cite 引文"
+  },
+  {
+   "en": "A citation in %s refers to the source \"%s\", which is not in the document's source list. In Word: References > Manage Sources, copy it to the \"Current List\", save, and run again.",
+   "zh": "%s 中有一条引文指向源“%s”，但它不在文档的源列表中。在 Word 中：引用 > 管理源，把它复制到“当前列表”，保存后再运行。"
+  },
+  {
+   "en": "A Citavi citation in %s cannot be decoded.",
+   "zh": "%s 中有一条 Citavi 引文无法解码。"
+  },
+  {
+   "en": "A Citavi citation in %s carries no reference data. In Word, on the Citavi tab, make sure \"save reference data in the document\" is on, refresh, save, and run again.",
+   "zh": "%s 中有一条 Citavi 引文不含文献数据。在 Word 的 Citavi 选项卡上确认已打开“save reference data in the document”，刷新并保存后再运行。"
+  },
+  {
+   "en": "An EndNote citation in %s holds no reference data. In Word, select everything, use EndNote > Convert Citations and Bibliography > Convert to Unformatted Citations and then Update Citations and Bibliography, save, and run again.",
+   "zh": "%s 中有一条 EndNote 引文不含文献数据。在 Word 中全选，用 EndNote > Convert Citations and Bibliography > Convert to Unformatted Citations，再点 Update Citations and Bibliography，保存后再运行。"
+  },
+  {
+   "en": "An EndNote citation in %s cannot be read (%s).",
+   "zh": "%s 中有一条 EndNote 引文无法读取（%s）。"
+  },
+  {
+   "en": "An EndNote citation (%s, %s) carries no reference data.",
+   "zh": "有一条 EndNote 引文（%s，%s）不含文献数据。"
+  },
+  {
+   "en": "uncited",
+   "zh": null
+  },
+  {
+   "en": "import marker",
+   "zh": "导入标记"
+  },
+  {
+   "en": "title and year",
+   "zh": "标题和年份"
+  },
+  {
+   "en": "web address and year",
+   "zh": "网址和年份"
+  },
+  {
+   "en": "web address and title",
+   "zh": "网址和标题"
+  },
+  {
+   "en": "author and year (no title)",
+   "zh": "作者和年份（无标题）"
+  },
+  {
+   "en": "reference type",
+   "zh": "文献类型"
+  },
+  {
+   "en": "author or editor",
+   "zh": "作者或编者"
+  },
+  {
+   "en": "authors and editors",
+   "zh": "作者和编者"
+  },
+  {
+   "en": "series editor",
+   "zh": "丛书编者"
+  },
+  {
+   "en": "series editors",
+   "zh": "丛书编者"
+  },
+  {
+   "en": "number of %s",
+   "zh": "%s的数量"
+  },
+  {
+   "en": "%s %d (EndNote reads this name as a person; it needs a comma at the end)",
+   "zh": "%s %d（EndNote 把这个名字当作人名；末尾需要加一个逗号）"
+  },
+  {
+   "en": "title formatting (italic, bold, superscript, subscript)",
+   "zh": "标题格式（斜体、粗体、上标、下标）"
+  },
+  {
+   "en": "journal / book / website / series",
+   "zh": "期刊 / 书 / 网站 / 丛书"
+  },
+  {
+   "en": "issue or number",
+   "zh": null
+  },
+  {
+   "en": "edition or version",
+   "zh": null
+  },
+  {
+   "en": "type of work",
+   "zh": null
+  },
+  {
+   "en": "ISBN / ISSN / report number",
+   "zh": "ISBN / ISSN / 报告编号"
+  },
+  {
+   "en": "web address",
+   "zh": "网址"
+  },
+  {
+   "en": "date accessed",
+   "zh": "访问日期"
+  },
+  {
+   "en": "a footnote mark",
+   "zh": "脚注标记"
+  },
+  {
+   "en": "an endnote mark",
+   "zh": "尾注标记"
+  },
+  {
+   "en": "a section break",
+   "zh": "分节符"
+  },
+  {
+   "en": "a picture",
+   "zh": "图片"
+  },
+  {
+   "en": "an embedded object",
+   "zh": "嵌入对象"
+  },
+  {
+   "en": "a text box",
+   "zh": "文本框"
+  },
+  {
+   "en": "%s is inside tracked changes. In Word, accept or reject all changes (Review > Accept), save, and run again.",
+   "zh": "%s在修订之中。请在 Word 中接受或拒绝所有修订（审阅 > 接受），保存后再运行。"
+  },
+  {
+   "en": "%s contains tracked changes. In Word, accept or reject all changes (Review > Accept), save, and run again.",
+   "zh": "%s中有修订。请在 Word 中接受或拒绝所有修订（审阅 > 接受），保存后再运行。"
+  },
+  {
+   "en": "%s contains %s, which this program does not move. Move it out of the citation in Word, save, and run again.",
+   "zh": "%s中有%s，本程序不会移动它。请在 Word 中把它移出引文，保存后再运行。"
+  },
+  {
+   "en": "%s starts and ends in different places of the document structure (for example half inside a hyperlink or content control). Retype the text around it in Word, save, and run again.",
+   "zh": "%s的开头和结尾位于文档结构的不同位置（例如一半在超链接或内容控件中）。请在 Word 中重新输入它周围的文字，保存后再运行。"
+  },
+  {
+   "en": "%s is not inside a text run; the document structure is unusual.",
+   "zh": "%s不在正常的文字中；文档结构不寻常。"
+  },
+  {
+   "en": "%s: the document structure is unusual.",
+   "zh": "%s：文档结构不寻常。"
+  },
+  {
+   "en": "%s runs across two paragraphs. Remove the paragraph break inside it in Word and run again.",
+   "zh": "%s跨越了两个段落。请在 Word 中删除其中的段落标记后再运行。"
+  },
+  {
+   "en": "%s: a Mendeley Cite citation spans paragraphs; this layout is not supported. In Word, put it back inside one paragraph (or delete it and insert it again), save, and run again.",
+   "zh": "%s：有一条 Mendeley Cite 引文跨越了段落，不支持这种排版。请在 Word 中把它放回一个段落内（或删除后重新插入），保存后再运行。"
+  },
+  {
+   "en": "%s is not inside a paragraph; the document structure is unusual.",
+   "zh": "%s不在段落中；文档结构不寻常。"
+  },
+  {
+   "en": "%s contains tracked changes. Accept or reject all changes in Word, save, and run again.",
+   "zh": "%s中有修订。请在 Word 中接受或拒绝所有修订，保存后再运行。"
+  },
+  {
+   "en": "%s contains a comment. Move or delete the comment in Word, save, and run again.",
+   "zh": "%s中有批注。请在 Word 中移走或删除批注，保存后再运行。"
+  },
+  {
+   "en": "%s is partly inside a table, hyperlink or content control. Move it out in Word and run again.",
+   "zh": "%s有一部分在表格、超链接或内容控件中。请在 Word 中把它移出后再运行。"
+  },
+  {
+   "en": "%s contains a section break. Move the section break out of the bibliography in Word (or delete it), save, and run again.",
+   "zh": "%s中有分节符。请在 Word 中把分节符移出参考文献表（或删除），保存后再运行。"
+  },
+  {
+   "en": "citation %d hides the title (Word's \"Suppress Title\"); %s cannot, so where the style shows a title (for a reference without an author), it will show.",
+   "zh": "第 %d 条引文在 Word 中设为不显示标题；%s 没有这个选项，所以样式显示标题时（文献没有作者时）标题会出现。"
+  },
+  {
+   "en": "\"%s %s\" written as text after the citation (EndNote only knows page numbers)",
+   "zh": "“%s %s”写成了引文后的文字（EndNote 只认页码）"
+  },
+  {
+   "en": "\"author only\" has no EndNote equivalent; written as a normal citation",
+   "zh": "“仅作者”在 EndNote 中没有对应选项；写成普通引文"
+  },
+  {
+   "en": "Word's \"Suppress Title\" has no EndNote equivalent; where the style shows a title (for a reference without an author), it will show",
+   "zh": "Word 的“不显示标题”在 EndNote 中没有对应选项；样式显示标题时（文献没有作者时）标题会出现"
+  },
+  {
+   "en": " ADDIN ZOTERO_ITEM CSL_CITATION %s ",
+   "zh": null
+  },
+  {
+   "en": "Two citations overlap in the document; it may be damaged. Open it in Word, save, and run again.",
+   "zh": "文档中有两条引文重叠，文档可能已损坏。请在 Word 中打开并保存后再运行。"
+  },
+  {
+   "en": "The converted %s would not be valid (%s); nothing was written. Please report this.",
+   "zh": "转换后的 %s 将会无效（%s）；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "Track Changes is on in this document. Turn it off before updating citations in Word, or every update is recorded as a change.",
+   "zh": "此文档开着“修订”。在 Word 中更新引文前请先关闭它，否则每次更新都会记为修订。"
+  },
+  {
+   "en": "This looks like the file that \"Convert to EndNote\" (to-endnote) wrote from %s.docx. To use it, let EndNote format it as said above. To convert to Zotero, you do not need it: the original, %s.docx, still has its citations.",
+   "zh": "这看起来是“转成 EndNote”（to-endnote）由 %s.docx 写出的文件。要使用它，请按上面所说让 EndNote 排版。转成 Zotero 不需要它：原文件 %s.docx 仍有原来的引文。"
+  },
+  {
+   "en": "%s already %s curly braces, which EndNote reads as citations, e.g. \"%s\". Change them, or set other Temporary Citation Delimiters in EndNote.",
+   "zh": "%s已含有%.0s花括号，EndNote 会把它们当作引文，例如“%s”。请改掉，或在 EndNote 中另设 Temporary Citation Delimiters。"
+  },
+  {
+   "en": "Zotero citations from Google Docs",
+   "zh": "来自 Google 文档的 Zotero 引文"
+  },
+  {
+   "en": "the document was downloaded from Google Docs as .docx, which keeps only a link for each citation, not its data",
+   "zh": "文档是从 Google 文档下载的 .docx，每条引文只保留了链接，没有数据"
+  },
+  {
+   "en": "in the Google Doc, use File > Make a copy; in the copy, Zotero > Switch word processors...; download it as .docx; open that file in Word and click Zotero > Refresh. Then run this again.",
+   "zh": "在 Google 文档中用“文件 > 创建副本”；在副本中用 Zotero > Switch word processors…；下载为 .docx；在 Word 中打开它并点 Zotero > Refresh。然后再运行。"
+  },
+  {
+   "en": "Paperpile citations from Google Docs",
+   "zh": "来自 Google 文档的 Paperpile 引文"
+  },
+  {
+   "en": "the document was downloaded from Google Docs as .docx, which keeps only a link for each citation",
+   "zh": "文档是从 Google 文档下载的 .docx，每条引文只保留了链接"
+  },
+  {
+   "en": "use Paperpile's own conversion from Google Docs to Word (see Paperpile's help); this program cannot read Paperpile citations.",
+   "zh": "请用 Paperpile 自己的 Google 文档到 Word 的转换（见 Paperpile 的帮助）；本程序无法读取 Paperpile 引文。"
+  },
+  {
+   "en": "Zotero, Mendeley or Word",
+   "zh": "Zotero、Mendeley 或 Word"
+  },
+  {
+   "en": "The text has %s to %s... (%s). Likely reason: %s. What to do: %s",
+   "zh": "正文中有 %s指向 %s…（%s）。可能的原因：%s。做法：%s"
+  },
+  {
+   "en": "link",
+   "zh": null
+  },
+  {
+   "en": "Zotero citations are stored as bookmarks. Likely reason: the file was saved from LibreOffice, or Zotero's Document Preferences store citations as bookmarks. What to do: in Word, Zotero > Document Preferences > store citations as \"Fields\", save, and run again.",
+   "zh": "Zotero 引文存成了书签。可能的原因：文件是从 LibreOffice 保存的，或 Zotero 的“文档首选项”设为把引注存储为书签。做法：在 Word 中点 Zotero > Document Preferences，取消勾选“引注存储为书签”，保存后再运行。"
+  },
+  {
+   "en": "The document is in Zotero's transfer format (made with \"Switch to a different word processor\"). What to do: open it in Word and click Zotero > Refresh, save, and run again.",
+   "zh": "文档是 Zotero 的转移格式（用“改用其他的文档编辑软件…”生成）。做法：在 Word 中打开它，点 Zotero > Refresh，保存后再运行。"
+  },
+  {
+   "en": "Zotero's Document Preferences have \"Automatically update citations\" turned off, so the citation text in Word may be out of date (numbers, \"ibid.\", disambiguation). This does not affect the conversion, which uses the data stored in each citation; click Zotero > Refresh if you want to see the current text first.",
+   "zh": "Zotero 的“文档首选项”关闭了“自动更新引注”，所以 Word 中的引文文字可能不是最新的（编号、“同上”、消歧）。这不影响转换，转换用的是每条引文中存的数据；想先看到最新文字，可点 Zotero > Refresh。"
+  },
+  {
+   "en": "The bibliography is plain text (%s paragraphs in the \"%s\" style, but no citation fields). Likely reason: the citations were turned into plain text (in %s: Unlink Citations, Convert to Plain Text or Remove Field Codes), or the text was pasted from another file. Plain text cannot be converted: use a copy saved before that step.",
+   "zh": "参考文献表是纯文本（%s 个段落用了“%s”样式，但没有引文域）。可能的原因：引文被转成了纯文本（在 %s 中：Unlink Citations、Convert to Plain Text 或 Remove Field Codes），或文字是从别的文件粘贴来的。纯文本无法转换：请用那一步之前保存的副本。"
+  },
+  {
+   "en": "Word's source list in this file holds %s, but the text has no Word citations. Likely reason: they were converted to static text (References > Citations > Convert citation to static text) or deleted.",
+   "zh": "此文件的 Word 源列表中有 %s，但正文中没有 Word 引文。可能的原因：引文被转成了静态文本，或被删除了。"
+  },
+  {
+   "en": "%s from %s cannot be read by this program (%s). What to do: ask for a copy saved before the citations were inserted, or in %s export the references and insert the citations again with your reference manager.",
+   "zh": "%s来自 %s，本程序无法读取（%s）。做法：索取插入引文之前保存的副本，或在 %s 中导出文献，用自己的文献管理软件重新插入引文。"
+  },
+  {
+   "en": "its format is not public",
+   "zh": "它的格式不公开"
+  },
+  {
+   "en": "%s %s no text or \"{Citation}\": %s has not formatted %s yet. Likely reason: %s was closed during an update, or the document was not refreshed after %s inserted. This does not stop the conversion.",
+   "zh": "%s%.0s没有文字或只显示“{Citation}”：%s 还没有排版%.0s。可能的原因：%s 在更新时被关闭，或插入后文档没有刷新%.0s。这不影响转换。"
+  },
+  {
+   "en": "it was",
+   "zh": null
+  },
+  {
+   "en": "they were",
+   "zh": null
+  },
+  {
+   "en": "%s %s different text in Word from what %s last wrote (citation %d shows \"%s\", %s wrote \"%s\"). Likely reason: %s edited by hand in Word, or the document was not refreshed after a change (for example a new style or edited references). %s",
+   "zh": "%s%.0s在 Word 中显示的文字与 %s 上次写入的不同（第 %d 条引文显示“%s”，%s 写入的是“%s”）。可能的原因：%.0s在 Word 中被手动修改过，或改动（如换样式、改文献）后文档没有刷新。%s"
+  },
+  {
+   "en": "The converted citations keep the text shown in Word until Mendeley Cite formats them again, which replaces hand edits.",
+   "zh": "转换后的引文保留 Word 中显示的文字，直到 Mendeley Cite 重新排版，那时手动修改会被替换。"
+  },
+  {
+   "en": "The conversion rebuilds citations from their reference data, so hand edits are not kept.",
+   "zh": "转换按文献数据重建引文，所以手动修改不会保留。"
+  },
+  {
+   "en": "its format is not public; if you can share a test document, support may be added",
+   "zh": "它的格式不公开；如果能提供测试文档，或许可以支持"
+  },
+  {
+   "en": "RefWorks keeps the reference data in its online library, not in the document",
+   "zh": "RefWorks 把文献数据存在在线库中，而不是文档里"
+  },
+  {
+   "en": "JabRef has no Word citations of its own",
+   "zh": "JabRef 没有自己的 Word 引文"
+  },
+  {
+   "en": "The document has no %s to convert.",
+   "zh": "文档中没有要转换的 %s。"
+  },
+  {
+   "en": "The document has %s, such as \"%s\". EndNote has not formatted them yet, so they are plain text, not citations. Likely reason: EndNote's Instant Formatting is off, \"Convert to Unformatted Citations\" was used, or the file was written by this program's \"Convert to EndNote\" (to-endnote). To format them, open the document in Word with your EndNote library open and click EndNote > Update Citations and Bibliography, then save.",
+   "zh": "文档中有 %s，例如“%s”。EndNote 还没有排版它们，所以它们是纯文本，不是引文。可能的原因：EndNote 的 Instant Formatting 关着，用过“Convert to Unformatted Citations”，或文件是本程序的“转成 EndNote”（to-endnote）写出的。要排版它们：打开 EndNote 库，在 Word 中打开文档，点 EndNote > Update Citations and Bibliography，然后保存。"
+  },
+  {
+   "en": "There are citations in %s (headers, footers or comments). This program only converts the text, footnotes and endnotes. Move them, save, and run again.",
+   "zh": "%s 中有引文（页眉、页脚或批注）。本程序只转换正文、脚注和尾注。请移走它们，保存后再运行。"
+  },
+  {
+   "en": "Mendeley Desktop",
+   "zh": null
+  },
+  {
+   "en": "Mendeley Cite",
+   "zh": null
+  },
+  {
+   "en": "Word",
+   "zh": null
+  },
+  {
+   "en": "Document: %s",
+   "zh": "文档：%s"
+  },
+  {
+   "en": "  %s (%s)%s; %s",
+   "zh": "  %s（%s）%s；%s"
+  },
+  {
+   "en": ", %d in footnotes or endnotes",
+   "zh": "，其中 %d 条在脚注或尾注中"
+  },
+  {
+   "en": "  Not converted: %s.",
+   "zh": "  未转换：%s。"
+  },
+  {
+   "en": "%d field(s) from %s",
+   "zh": "%d 个来自 %s 的域"
+  },
+  {
+   "en": "  Zotero style: %s",
+   "zh": "  Zotero 样式：%s"
+  },
+  {
+   "en": "  Problem: ",
+   "zh": "  问题："
+  },
+  {
+   "en": "  Problem: a %s citation in %s cannot be converted (only text, footnotes and endnotes).",
+   "zh": "  问题：一条 %s 引文（在 %s 中）无法转换（只转换正文、脚注和尾注）。"
+  },
+  {
+   "en": "  Note: ",
+   "zh": "  注："
+  },
+  {
+   "en": "  %s:",
+   "zh": "  %s："
+  },
+  {
+   "en": "   %3d. %s%s",
+   "zh": null
+  },
+  {
+   "en": "  doi:",
+   "zh": null
+  },
+  {
+   "en": "to-endnote",
+   "zh": null
+  },
+  {
+   "en": "to-zotero",
+   "zh": null
+  },
+  {
+   "en": "to-mendeley",
+   "zh": null
+  },
+  {
+   "en": "to-word",
+   "zh": null
+  },
+  {
+   "en": "Convert to EndNote",
+   "zh": "转成 EndNote"
+  },
+  {
+   "en": "Convert to Zotero",
+   "zh": "转成 Zotero"
+  },
+  {
+   "en": "Convert to Mendeley",
+   "zh": "转成 Mendeley"
+  },
+  {
+   "en": "Convert to Word's own citations",
+   "zh": "转成 Word 自带引文"
+  },
+  {
+   "en": " (made with Word's References > Insert Citation)",
+   "zh": "（用 Word 的“引用 > 插入引文”插入）"
+  },
+  {
+   "en": "  Note: %d Word citations that stand side by side (only spaces between them) are read as %s of several references, as the other reference managers keep it (--no-join, or unticking \"Join Word citations side by side\" in the window, keeps them apart).",
+   "zh": "  注：%d 条相邻的 Word 引文（之间只有空格）合成了 %s，每条含多个文献，与其他文献管理软件保存这种引文的方式一致（用 --no-join，或在窗口中取消勾选“相邻的 Word 引文合成一条”，可分开保留）。"
+  },
+  {
+   "en": "level",
+   "zh": null
+  },
+  {
+   "en": "stop",
+   "zh": null
+  },
+  {
+   "en": "join",
+   "zh": null
+  },
+  {
+   "en": "This file cannot be read: see below.",
+   "zh": "无法读取此文件：见下文。"
+  },
+  {
+   "en": "File: %s",
+   "zh": "文件：%s"
+  },
+  {
+   "en": "no citations from a reference manager",
+   "zh": "没有文献管理软件的引文"
+  },
+  {
+   "en": "no bibliography",
+   "zh": "没有参考文献表"
+  },
+  {
+   "en": "  Contains: %s; %s.",
+   "zh": "  内容：%s；%s。"
+  },
+  {
+   "en": "  %s in footnotes or endnotes.",
+   "zh": "  %s在脚注或尾注中。"
+  },
+  {
+   "en": "A %s citation in %s cannot be converted (only the text, footnotes and endnotes can).",
+   "zh": "一条 %s 引文（在 %s 中）无法转换（只能转换正文、脚注和尾注）。"
+  },
+  {
+   "en": "The checks for notes stopped early (%s).",
+   "zh": "注意事项的检查提前中止了（%s）。"
+  },
+  {
+   "en": "The document is in Zotero's transfer format (see the note below).",
+   "zh": "文档是 Zotero 的转移格式（见下面的说明）。"
+  },
+  {
+   "en": "not found",
+   "zh": "未找到"
+  },
+  {
+   "en": "  Zotero database: %s; the citations will be linked to the items you already have.",
+   "zh": "  Zotero 数据库：%s；引文会链接到库中已有的条目。"
+  },
+  {
+   "en": "Zotero's database: %s, so the citations will not be linked to the items you already have, and importing the import file would duplicate them. Give it under Options (Zotero shows its folder under Settings > Advanced > Files and Folders).",
+   "zh": "Zotero 数据库：%s，所以引文不会链接到库中已有的条目，导入导入文件还会产生重复条目。请在“选项”中指定它（Zotero 在 设置 > 高级 > 文件和文件夹 中显示它的文件夹）。"
+  },
+  {
+   "en": "ok",
+   "zh": null
+  },
+  {
+   "en": "%s will stay as %s.",
+   "zh": "%s保持不变%.0s。"
+  },
+  {
+   "en": "it is",
+   "zh": null
+  },
+  {
+   "en": "they are",
+   "zh": null
+  },
+  {
+   "en": "Ready: click Run. ",
+   "zh": "可以了：点“运行”。"
+  },
+  {
+   "en": "Ready: click Run.",
+   "zh": "可以了：点“运行”。"
+  },
+  {
+   "en": "%s; %s. Ready: click Run.%s",
+   "zh": "%s；%s。可以了：点“运行”。%s"
+  },
+  {
+   "en": " See the notes below.",
+   "zh": "见下面的注意事项。"
+  },
+  {
+   "en": "%s, but it cannot be converted as it is: see below.",
+   "zh": "%s，但不能直接转换：见下文。"
+  },
+  {
+   "en": "%s: nothing to convert in this direction. Choose \"%s\".",
+   "zh": "%s：这个方向没有可转换的。请选“%s”。"
+  },
+  {
+   "en": "%s: they are Mendeley's already. To move them to Zotero or EndNote, choose that task.",
+   "zh": "%s：它们已经是 Mendeley 的引文。要转成 Zotero 或 EndNote，请选那个任务。"
+  },
+  {
+   "en": "%s: they are Word's own already. To move them to a reference manager, choose that task.",
+   "zh": "%s：它们已经是 Word 自带引文。要转到某个文献管理软件，请选那个任务。"
+  },
+  {
+   "en": "Nothing to convert: this file has %s.%s",
+   "zh": "没有可转换的：%s。%s"
+  },
+  {
+   "en": " See below.",
+   "zh": "见下文。"
+  },
+  {
+   "en": "This file has %s.%s",
+   "zh": "%s。%s"
+  },
+  {
+   "en": "%s that EndNote has not formatted yet, such as \"%s\"",
+   "zh": "此文件中有 %s（EndNote 尚未排版），例如“%s”"
+  },
+  {
+   "en": "only links (%s), because it was downloaded from Google Docs",
+   "zh": "此文件只有链接（%s），因为它是从 Google 文档下载的"
+  },
+  {
+   "en": "Zotero citations in the transfer format, which Word must refresh first",
+   "zh": "此文件中的 Zotero 引文是转移格式，须先在 Word 中刷新"
+  },
+  {
+   "en": "Zotero citations stored as bookmarks, not fields",
+   "zh": "此文件中的 Zotero 引文存成了书签，而不是域"
+  },
+  {
+   "en": "citations from %s, which this program cannot read",
+   "zh": "此文件中有来自 %s 的引文，本程序无法读取"
+  },
+  {
+   "en": "a bibliography in plain text but no citation fields",
+   "zh": "此文件中有纯文本的参考文献表，但没有引文域"
+  },
+  {
+   "en": "a Word source list but no Word citations in the text",
+   "zh": "此文件中有 Word 源列表，但正文中没有 Word 引文"
+  },
+  {
+   "en": "  %s cited",
+   "zh": "  引用了 %s"
+  },
+  {
+   "en": "  %s from Word's source list, not cited in the text, %s along (Word's bibliography listed %s)",
+   "zh": "  %s来自 Word 的源列表、正文未引用，也会带过去%.0s（Word 的参考文献表列出了它们%.0s）"
+  },
+  {
+   "en": "%s carry no reference data in the document. Likely reason: they were inserted by an old version of Zotero or Mendeley, which stored only a link to the library. What to do: open the document in Word with that library, click Zotero > Refresh (or Mendeley > Refresh), save, and run again.",
+   "zh": "%s在文档中没有文献数据。可能的原因：它们是旧版 Zotero 或 Mendeley 插入的，只存了指向库的链接。做法：打开那个库，在 Word 中打开文档，点 Zotero > Refresh（或 Mendeley > Refresh），保存后再运行。"
+  },
+  {
+   "en": "reading Citavi citations is experimental: it follows published descriptions of Citavi's format and was tested on generated files, not yet on many files made by Citavi itself. Check every converted reference, and please report problems. Citavi data with no field in the target are kept as \"Citavi ...: ...\" lines in the note.",
+   "zh": "读取 Citavi 引文是试验性功能：依据公开的 Citavi 格式说明编写，用生成的文件测试过，尚未在很多 Citavi 生成的文件上测试。请逐条核对转换后的文献，有问题请报告。目标中没有对应字段的 Citavi 数据，以“Citavi …: …”行保存在备注中。"
+  },
+  {
+   "en": "reading Word's own citations (References > Insert Citation) is new; check the converted references.",
+   "zh": "读取 Word 自带引文（引用 > 插入引文）是新功能；请核对转换后的文献。"
+  },
+  {
+   "en": "%s in Word's source list %s not cited in the text (%s). Word's bibliography listed every source in that list, %s",
+   "zh": "Word 源列表中有 %s%.0s在正文中未被引用（%s）。Word 的参考文献表列出了该列表中的每个源，%s"
+  },
+  {
+   "en": "so %s along (--no-uncited, or unticking \"Uncited sources\" in the window, leaves %s out).",
+   "zh": "所以它们也会带过去%.0s（用 --no-uncited，或在窗口中取消勾选“Word 源列表中未引用的源”，可不带%.0s）。"
+  },
+  {
+   "en": "it comes",
+   "zh": null
+  },
+  {
+   "en": "they come",
+   "zh": null
+  },
+  {
+   "en": "but %s left out, as asked (--no-uncited).",
+   "zh": "但按要求%.0s不带过去（--no-uncited）。"
+  },
+  {
+   "en": "citation %d was edited by hand (\"%s\"); it will be generated afresh, so redo the edit if you still need it.",
+   "zh": "第 %d 条引文被手动修改过（“%s”）；它会重新生成，如果仍需要这处修改，请重做。"
+  },
+  {
+   "en": "check",
+   "zh": null
+  },
+  {
+   "en": "Report saved: %s",
+   "zh": "报告已保存：%s"
+  },
+  {
+   "en": "%s in the Zotero bibliography %s not cited in the text; EndNote will leave %s out (add %s in EndNote with Edit & Manage Citations > Show Only in Bibliography).",
+   "zh": "Zotero 参考文献表中有 %s%.0s在正文中未被引用；EndNote 会把它们%.0s去掉（可在 EndNote 中用 Edit & Manage Citations > Show Only in Bibliography 加上%.0s）。"
+  },
+  {
+   "en": "%s in the Zotero bibliography %s edited by hand; EndNote will generate %s afresh.",
+   "zh": "Zotero 参考文献表中有 %s%.0s被手动修改过；EndNote 会重新生成%.0s。"
+  },
+  {
+   "en": "%s removed from the Zotero bibliography will appear in the EndNote one.",
+   "zh": "从 Zotero 参考文献表中删去的 %s会出现在 EndNote 的参考文献表中。"
+  },
+  {
+   "en": "  Note: the converted file ends in %s like the original, because Word opens a %s file only under that name.",
+   "zh": "  注：转换后的文件和原文件一样以 %s 结尾，因为 Word 只按这个扩展名打开 %s 文件。"
+  },
+  {
+   "en": "%s without an author had \"exclude author\" set in citations shown as numbers. That shows nothing in a numbered style, and EndNote sets it by itself for such references; author-date styles would show only the year. It is left out.",
+   "zh": "%s没有作者，却在显示为编号的引文中设了“exclude author”（不显示作者）。这在编号样式中不起作用，EndNote 也会为这类文献自动设置；著者-出版年样式则只会显示年份。已去掉这一设置。"
+  },
+  {
+   "en": "The document is in Zotero's transfer format. Open it in Word, click Zotero > Refresh, save, and run again.",
+   "zh": "文档是 Zotero 的转移格式。请在 Word 中打开它，点 Zotero > Refresh，保存后再运行。"
+  },
+  {
+   "en": "The Zotero citations are stored as bookmarks. In Word: Zotero > Document Preferences > store citations as \"Fields\", save, and run again.",
+   "zh": "Zotero 引文存成了书签。在 Word 中点 Zotero > Document Preferences，取消勾选“引注存储为书签”，保存后再运行。"
+  },
+  {
+   "en": "Zotero, Mendeley, Citavi or Word citations",
+   "zh": "Zotero、Mendeley、Citavi 或 Word 引文"
+  },
+  {
+   "en": "Possible mistakes in the reference data (they come from the reference manager; fix them there, refresh the citations in Word, and run again):",
+   "zh": "文献数据中可能的错误（来自文献管理软件；请在那里更正，在 Word 中刷新引文，然后再运行）："
+  },
+  {
+   "en": "  Note: %s is cited through %s (in different libraries?); one EndNote record will serve them all.",
+   "zh": "  注：%s通过 %s被引用（在不同的库中？）；一条 EndNote 记录会供它们共用。"
+  },
+  {
+   "en": "EndNote shows only the part before the comma of a group author whose name has a comma, so in-text citations will read \"%s\" (an EndNote limitation; the bibliography shows the full name).",
+   "zh": "EndNote 对名称中带逗号的团体作者只显示逗号前的部分，所以正文引文会显示为“%s”（这是 EndNote 的限制；参考文献表显示全名）。"
+  },
+  {
+   "en": "the document also has %s; %s left as %s.",
+   "zh": "文档中还有 %s，保持不变%.0s%.0s。"
+  },
+  {
+   "en": "Mendeley Cite support is new; check the converted citations.",
+   "zh": "对 Mendeley Cite 的支持是新功能；请核对转换后的引文。"
+  },
+  {
+   "en": "--record-only: author-date styles show nothing in the text for {#12}; use this only with a numbered style.",
+   "zh": "--record-only：著者-出版年样式中 {#12} 在正文里什么也不显示；只在编号样式中使用它。"
+  },
+  {
+   "en": "%s\nNothing was written, not even the import file: fix this first, so that the Word file can be written once EndNote has the references.",
+   "zh": "%s\n未写出任何文件，导入文件也没有：请先解决这个问题，这样 EndNote 有了这些文献后就能写出 Word 文件。"
+  },
+  {
+   "en": "%s also cited by EndNote citations already in the document, so %s left out of the import file (%s should already be in your EndNote library).",
+   "zh": "%s也被文档中已有的 EndNote 引文引用，所以没有写进导入文件%.0s（它们应已在 EndNote 库中%.0s）。"
+  },
+  {
+   "en": "Nothing needs importing. Next: in EndNote, File > Export (type XML) the library, then run: to-endnote \"%s\" \"<the exported .xml>\"",
+   "zh": "不需要导入任何文献。下一步：在 EndNote 中用 File > Export 把库导出为 XML，然后运行：to-endnote \"%s\" \"<导出的 .xml>\""
+  },
+  {
+   "en": "all cited references",
+   "zh": "所有被引用的文献"
+  },
+  {
+   "en": "the references not yet cited by EndNote",
+   "zh": "尚未被 EndNote 引用的文献"
+  },
+  {
+   "en": "Library export: %s (%s, %s)",
+   "zh": "库的导出文件：%s（%s，%s）"
+  },
+  {
+   "en": "EndNote XML",
+   "zh": null
+  },
+  {
+   "en": "RIS text",
+   "zh": "RIS 文本"
+  },
+  {
+   "en": "No records were found in %s.",
+   "zh": "%s 中没有找到任何记录。"
+  },
+  {
+   "en": "The records in %s have no EndNote record numbers (made by: %s). Use a file that EndNote itself exported (File > Export, type XML), not one from Zotero or from this program.",
+   "zh": "%s 中的记录没有 EndNote 记录号（生成者：%s）。请用 EndNote 自己导出的文件（File > Export，类型 XML），不要用 Zotero 或本程序生成的。"
+  },
+  {
+   "en": "The RIS file has no ID lines (record numbers). In EndNote, export with the output style \"RefMan (RIS) Export\", or better, export as XML.",
+   "zh": "RIS 文件没有 ID 行（记录号）。请在 EndNote 中用输出样式“RefMan (RIS) Export”导出，最好改为导出 XML。"
+  },
+  {
+   "en": "Record numbers repeat in %s (%s). The file may combine exports of different libraries.",
+   "zh": "%s 中的记录号有重复（%s）。这个文件可能合并了不同库的导出。"
+  },
+  {
+   "en": "%s mixes records from %d EndNote libraries. Export from the one library you will use with Word.",
+   "zh": "%s 混有来自 %d 个 EndNote 库的记录。请只从要配合 Word 使用的那个库导出。"
+  },
+  {
+   "en": "the export is RIS text, so reference types and title formatting cannot be checked; export as XML for a full check.",
+   "zh": "导出文件是 RIS 文本，所以无法核对文献类型和标题格式；导出为 XML 可完整核对。"
+  },
+  {
+   "en": "%s: record %s has its DOI but another title, so it is treated as a different work.",
+   "zh": "%s：记录 %s 的 DOI 相同但标题不同，所以当作另一篇文献。"
+  },
+  {
+   "en": "%s: your library has duplicates (records %s); using record %s. If you remove duplicates in EndNote, keep that one (or remove them first, export again, and run again): a citation of a removed record is not found.",
+   "zh": "%s：库中有重复记录（%s）；使用记录 %s。如果要在 EndNote 中删除重复记录，请保留这一条（或先删除，再导出并重新运行）：引用了已删除记录的引文会找不到。"
+  },
+  {
+   "en": "%s: the EndNote citations already in the document point to record %s, but in your library it is record %s (the citations may come from another library). If EndNote lists it twice, use Edit & Manage Citations to replace the old citations.",
+   "zh": "%s：文档中已有的 EndNote 引文指向记录 %s，但在提供的库中它是记录 %s（这些引文可能来自另一个库）。如果 EndNote 把它列了两次，请用 Edit & Manage Citations 替换旧引文。"
+  },
+  {
+   "en": "Found in the library: %d of %d (%s)",
+   "zh": "在库中找到：%d / %d（%s）"
+  },
+  {
+   "en": "  Several records could be this reference (%s): %s",
+   "zh": "  有多条记录可能是这篇文献（%s）：%s"
+  },
+  {
+   "en": "  Record #%s matches %s:",
+   "zh": "  记录 #%s 与 %s相符："
+  },
+  {
+   "en": "     %s",
+   "zh": null
+  },
+  {
+   "en": "Nothing was written. Make the records above unambiguous in EndNote (merge or delete duplicates, or correct titles), export again, and run again.",
+   "zh": "未写出任何文件。请在 EndNote 中让上面的记录不再含糊（合并或删除重复记录，或更正标题），重新导出后再运行。"
+  },
+  {
+   "en": "Not in the library: %s",
+   "zh": "库中没有：%s"
+  },
+  {
+   "en": "   %s",
+   "zh": null
+  },
+  {
+   "en": "the missing references",
+   "zh": "缺少的文献"
+  },
+  {
+   "en": "Checking the library records against the reference data stored in the document:",
+   "zh": "用文档中存的文献数据核对库中的记录："
+  },
+  {
+   "en": "  #%s %s",
+   "zh": null
+  },
+  {
+   "en": "  %s",
+   "zh": null
+  },
+  {
+   "en": "All match.",
+   "zh": "全部一致。"
+  },
+  {
+   "en": "  Likely reason: the references were edited in the reference manager or in EndNote after the citations in Word were last updated, or the EndNote records came from an older import. EndNote will use its own records. If the document's values are the right ones, correct the records in EndNote (or delete them and import again), export, and run again.",
+   "zh": "  可能的原因：在 Word 中最后一次更新引文之后，文献在文献管理软件或 EndNote 中被修改过，或 EndNote 记录来自更早的导入。EndNote 会使用它自己的记录。如果文档中的值是对的，请在 EndNote 中更正这些记录（或删除后重新导入），再导出并重新运行。"
+  },
+  {
+   "en": "Journal abbreviations: for %s, the abbreviation in EndNote's Journals term list differs from the one stored in the document. Styles that print abbreviations use the term list:",
+   "zh": "期刊缩写：%s在 EndNote 的 Journals 术语表中的缩写与文档中存的不同。打印缩写的样式会使用术语表："
+  },
+  {
+   "en": "   %s: document \"%s\"; term list \"%s\"",
+   "zh": "   %s：文档中为“%s”；术语表中为“%s”"
+  },
+  {
+   "en": "   (not written to the term file: \"%s\" and \"%s\" look swapped; fix it in the reference manager first)",
+   "zh": "   （未写进术语文件：“%s”和“%s”看起来颠倒了；请先在文献管理软件中更正）"
+  },
+  {
+   "en": "  Written: %s. To use it: in EndNote, Library > Open Term Lists > Journals Term List (Tools menu in older versions); delete these journals; on the Lists tab click Import List and choose this file.",
+   "zh": "  已写出：%s。用法：在 EndNote 中打开 Library > Open Term Lists > Journals Term List（旧版本在 Tools 菜单中）；删除这些期刊；在 Lists 选项卡上点 Import List，选这个文件。"
+  },
+  {
+   "en": "  (Some names have accents; check them in the term list after importing.)",
+   "zh": "  （有些名称带重音符号；导入后请在术语表中核对。）"
+  },
+  {
+   "en": "--strict: references differ, so nothing was written.",
+   "zh": "--strict：文献有不一致，所以未写出任何文件。"
+  },
+  {
+   "en": "%s from Word's source list %s written as EndNote citations shown only in the bibliography (%s, EndNote's \"Show Only in Bibliography\"), %s.",
+   "zh": "Word 源列表中的 %s%.0s写成了只在参考文献表中显示的 EndNote 引文（%s，即 EndNote 的“Show Only in Bibliography”），位置在%s。"
+  },
+  {
+   "en": "where the old bibliography was",
+   "zh": "原参考文献表处"
+  },
+  {
+   "en": "after the last citation",
+   "zh": "最后一条引文之后"
+  },
+  {
+   "en": "Citation %d",
+   "zh": "第 %d 条引文"
+  },
+  {
+   "en": "citation %d: %s",
+   "zh": "第 %d 条引文：%s"
+  },
+  {
+   "en": "citations %d and %d (the author, then the year with \"Omit Author\") became one EndNote \"Author (Year)\" citation.",
+   "zh": "第 %d 和 %d 条引文（先是作者，再是“省略作者”的年份）合成了一条 EndNote“Author (Year)”引文。"
+  },
+  {
+   "en": "The bibliography",
+   "zh": "参考文献表"
+  },
+  {
+   "en": "%s were left in the converted document; nothing was written. Please report this.",
+   "zh": "转换后的文档中留下了 %s；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "Check only (--check): nothing was written.",
+   "zh": "只检查（--check）：未写出任何文件。"
+  },
+  {
+   "en": "Written: %s",
+   "zh": "已写出：%s"
+  },
+  {
+   "en": "Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.",
+   "zh": "下一步：打开 EndNote 库；在 Word 中打开这个文件；选样式；点 Update Citations and Bibliography。"
+  },
+  {
+   "en": "      Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.",
+   "zh": "      临时引文形如 {Smith, 2020 #12}；EndNote 可按任何样式排版它们。"
+  },
+  {
+   "en": "journal \"%s\" and abbreviation \"%s\" look swapped",
+   "zh": "期刊“%s”和缩写“%s”看起来颠倒了"
+  },
+  {
+   "en": "author \"%s, %s\": an initial is in the family name",
+   "zh": "作者“%s, %s”：姓中有首字母缩写"
+  },
+  {
+   "en": "author \"%s, %s\" is \"%s, %s\" in another reference",
+   "zh": "作者“%s, %s”在另一篇文献中是“%s, %s”"
+  },
+  {
+   "en": "journal article with a volume but no pages or article number",
+   "zh": "期刊文章有卷号，但没有页码或文章编号"
+  },
+  {
+   "en": "its title is the name of a file this tool wrote: probably a wrong entry, made when that file was added to the reference manager as a document. Delete it there, and its citation in Word",
+   "zh": "标题是本工具写出的文件名：多半是错误条目，是把那个文件当作文档加进文献管理软件时产生的。请在那里删除它，并删除它在 Word 中的引文"
+  },
+  {
+   "en": "language is \"%s\" but the title has no Chinese/Japanese/Korean text",
+   "zh": "语言是“%s”，但标题中没有中文、日文或韩文"
+  },
+  {
+   "en": "Application Support",
+   "zh": null
+  },
+  {
+   "en": "--zotero-db: not found: %s",
+   "zh": "--zotero-db：未找到：%s"
+  },
+  {
+   "en": "Zotero's database (zotero.sqlite) was not found in the usual place (needed for tags and collections). In Zotero, Edit > Settings > Advanced > Files and Folders shows the data directory; give the zotero.sqlite in it: --zotero-db \"<that folder>\\zotero.sqlite\", or \"Zotero database\" in the window.",
+   "zh": "在通常的位置没有找到 Zotero 的数据库（zotero.sqlite）（标签和分类需要它）。在 Zotero 中，编辑 > 设置 > 高级 > 文件和文件夹 显示数据目录；请指定其中的 zotero.sqlite：--zotero-db \"<那个文件夹>\\zotero.sqlite\"，或在窗口的“Zotero 数据库”中指定。"
+  },
+  {
+   "en": "SELECT count(*) FROM sqlite_master",
+   "zh": null
+  },
+  {
+   "en": "Zotero's database could not be read (%s): %s. Close Zotero and run again.",
+   "zh": "无法读取 Zotero 的数据库（%s）：%s。请关闭 Zotero 后再运行。"
+  },
+  {
+   "en": "SELECT name FROM sqlite_master WHERE type IN ('table', 'view')",
+   "zh": null
+  },
+  {
+   "en": "SELECT key, value FROM settings WHERE setting='account'",
+   "zh": null
+  },
+  {
+   "en": "SELECT libraryID, type FROM libraries",
+   "zh": null
+  },
+  {
+   "en": "My Library",
+   "zh": "我的文库"
+  },
+  {
+   "en": "SELECT groupID, libraryID, name FROM groups",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemTypeID, typeName FROM %s",
+   "zh": null
+  },
+  {
+   "en": "SELECT fieldID, fieldName FROM %s",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemTypeID, baseFieldID, fieldID FROM %s",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID FROM deletedItems",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, itemTypeID, libraryID, key FROM items",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, fieldID, value FROM itemData JOIN itemDataValues USING (valueID)",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, lastName, firstName, fieldMode FROM itemCreators JOIN creators USING (creatorID) ORDER BY itemID, orderIndex DESC",
+   "zh": null
+  },
+  {
+   "en": "Zotero's database could not be read (%s). Close Zotero and run again, or give a CSL JSON export of your library instead.",
+   "zh": "无法读取 Zotero 的数据库（%s）。请关闭 Zotero 后再运行，或改为提供 Zotero 库的 CSL JSON 导出文件。"
+  },
+  {
+   "en": "SELECT groupID, libraryID FROM groups",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, libraryID, key FROM items",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, object FROM itemRelations JOIN relationPredicates USING (predicateID) WHERE predicate = 'dc:replaces'",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemTags.itemID, tags.name, itemTags.type FROM itemTags JOIN tags USING (tagID)",
+   "zh": null
+  },
+  {
+   "en": "SELECT collectionID FROM deletedCollections",
+   "zh": null
+  },
+  {
+   "en": "SELECT collectionID, collectionName, parentCollectionID FROM collections",
+   "zh": null
+  },
+  {
+   "en": "SELECT collectionID, itemID FROM collectionItems",
+   "zh": null
+  },
+  {
+   "en": "SELECT itemID, parentItemID, note FROM itemNotes WHERE parentItemID IS NOT NULL ORDER BY itemID",
+   "zh": null
+  },
+  {
+   "en": "Zotero's database could not be read (%s). Close Zotero and run again.",
+   "zh": "无法读取 Zotero 的数据库（%s）。请关闭 Zotero 后再运行。"
+  },
+  {
+   "en": "%s no author (%s), so %s temporary citation has no name before the comma, as in {, %s#%s}. EndNote takes a missing author as \"Exclude Author\" (EndNote Preferences > Formatting: \"Omit Author and/or Year from formatted citation if removed from temporary citation\", on by default). Numbered styles look the same; for an author-date style, turn that preference off before Update Citations and Bibliography, or these citations will show only the year.",
+   "zh": "%s没有作者（%s），所以%.0s临时引文的逗号前没有名字，如 {, %s#%s}。EndNote 把缺少的作者当作“Exclude Author”（EndNote Preferences > Formatting 中的“Omit Author and/or Year from formatted citation if removed from temporary citation”，默认开启）。编号样式看起来一样；用著者-出版年样式时，请在 Update Citations and Bibliography 之前关掉这个选项，否则这些引文只显示年份。"
+  },
+  {
+   "en": "Check only (--check): the import file (%s) would hold %s; nothing was written.",
+   "zh": "只检查（--check）：导入文件（%s）将含 %s；未写出任何文件。"
+  },
+  {
+   "en": "Written: %s (%s: %s)",
+   "zh": "已写出：%s（%s：%s）"
+  },
+  {
+   "en": "  %s data with no field in their EndNote reference type (e.g. a journal article's publisher); it is kept in Research Notes, so converting back to Zotero restores it.",
+   "zh": "  %s在其 EndNote 文献类型中没有对应字段的数据（如期刊文章的出版者）；这些数据保存在 Research Notes 中，转回 Zotero 时会恢复。"
+  },
+  {
+   "en": "Not written yet: the Word file (%s). Its citations need the record numbers EndNote gives these references when it imports them, so it is written in step 3.",
+   "zh": "尚未写出：Word 文件（%s）。它的引文需要 EndNote 导入这些文献时分配的记录号，所以在第 3 步写出。"
+  },
+  {
+   "en": "Next: 1. EndNote: File > Import > File; choose this file; Import Option \"EndNote generated XML\"; Duplicates \"Import All\".",
+   "zh": "下一步：1. EndNote：File > Import > File；选这个文件；Import Option 选“EndNote generated XML”；Duplicates 选“Import All”。"
+  },
+  {
+   "en": "      2. EndNote: File > Export; type XML; the whole library (or at least every reference this document cites).",
+   "zh": "      2. EndNote：File > Export；类型 XML；导出整个库（或至少本文档引用的每篇文献）。"
+  },
+  {
+   "en": "      3. Run again with the exported file: to-endnote \"%s\" \"<the exported .xml>\" (in the window: choose it as \"EndNote export\"). That writes %s.",
+   "zh": "      3. 用导出的文件再运行：to-endnote \"%s\" \"<导出的 .xml>\"（在窗口中：选为“EndNote 导出文件”）。这一步写出 %s。"
+  },
+  {
+   "en": "      Some of these references in your EndNote library already? Then skip 1, which would list them twice: do 2 and 3, and only the ones the export lacks go into a new import file.",
+   "zh": "      其中有些文献已在 EndNote 库中？那就跳过第 1 步（否则会重复）：做第 2、3 步，导出文件中缺少的才会写进新的导入文件。"
+  },
+  {
+   "en": "all tags -> Keywords",
+   "zh": "所有标签 -> Keywords"
+  },
+  {
+   "en": "your own tags (not automatic ones) -> Keywords",
+   "zh": "自己加的标签（非自动标签）-> Keywords"
+  },
+  {
+   "en": "child notes -> Research Notes",
+   "zh": "子笔记 -> Research Notes"
+  },
+  {
+   "en": "  Zotero database: %d of %d references found (%s).",
+   "zh": "  Zotero 数据库：找到 %d / %d 篇文献（%s）。"
+  },
+  {
+   "en": "  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)",
+   "zh": "  （来自 Mendeley 的文献，或已不在这个 Zotero 数据库中的条目，没有这些内容。）"
+  },
+  {
+   "en": "Zotero collection: ",
+   "zh": null
+  },
+  {
+   "en": "Zotero collections: ",
+   "zh": null
+  },
+  {
+   "en": "[%s:%s] Imported by %s %s from %s on %s.%s",
+   "zh": null
+  },
+  {
+   "en": "\n\nZotero note:\n",
+   "zh": null
+  },
+  {
+   "en": "  Internal check failed for %s: %s",
+   "zh": "  内部核对未通过：%s：%s"
+  },
+  {
+   "en": "The import file did not pass its own check; nothing was written. Please report this.",
+   "zh": "导入文件没有通过自身核对；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "  Note: %s: its %s is longer than Mendeley keeps (Mendeley would drop the whole reference), so the import file has it in the notes instead.",
+   "zh": "  注：%s：它的 %s 超出 Mendeley 的长度上限（Mendeley 会丢掉整篇文献），所以导入文件把它放在备注中。"
+  },
+  {
+   "en": "  Note: Mendeley drops a thesis's university when it imports EndNote XML; after importing, add it in Mendeley (University) for %s.",
+   "zh": "  注：Mendeley 导入 EndNote XML 时会丢掉学位论文的大学；导入后请在 Mendeley 中为以下文献补上（University）：%s。"
+  },
+  {
+   "en": "  Note: %s italics or other formatting; with --plain-titles they go into Mendeley as plain text.",
+   "zh": "  注：%s斜体或其他格式；用 --plain-titles 时会以纯文本进入 Mendeley。"
+  },
+  {
+   "en": "  Note: %s italics, written as <i>...</i> typed into the title: Mendeley Cite prints them in italics in Word, but Mendeley's own list shows the tags. --plain-titles (in the window: untick \"Titles: italics as <i>...</i>\") writes plain titles instead.",
+   "zh": "  注：%s斜体，写成标题中的 <i>...</i>：Mendeley Cite 在 Word 中排成斜体，但 Mendeley 自己的列表会显示这些标签。--plain-titles（窗口中：取消勾选“标题：斜体写成 <i>...</i>”）则写成纯文本标题。"
+  },
+  {
+   "en": "EndNote, Mendeley, Citavi or Word citations",
+   "zh": "EndNote、Mendeley、Citavi 或 Word 引文"
+  },
+  {
+   "en": "Possible mistakes in the reference data (they come from the reference manager; fix them there, update the citations in Word, and run again):",
+   "zh": "文献数据中可能的错误（来自文献管理软件；请在那里更正，在 Word 中更新引文，然后再运行）："
+  },
+  {
+   "en": "%s: version \"%s\" is written as \"%s\" (EndNote keeps the version in its Edition field, where an earlier conversion added the ending).",
+   "zh": "%s：版本“%s”写成了“%s”（EndNote 把版本存在 Edition 字段中，之前的转换在那里加了后缀）。"
+  },
+  {
+   "en": "%s also cited by Zotero citations already in the document; the converted citations use the same Zotero %s.",
+   "zh": "%s也被文档中已有的 Zotero 引文引用；转换后的引文使用同样的 Zotero 条目%.0s。"
+  },
+  {
+   "en": "Zotero can also read Mendeley Desktop citations directly; converting them here keeps their Mendeley links, so Zotero relinks them if you imported your Mendeley library.",
+   "zh": "Zotero 也能直接读取 Mendeley Desktop 引文；在这里转换会保留它们的 Mendeley 链接，所以如果导入过 Mendeley 库，Zotero 会重新链接它们。"
+  },
+  {
+   "en": "reading %s is new; please check the converted document.",
+   "zh": "读取 %s是新功能；请检查转换后的文档。"
+  },
+  {
+   "en": "EndNote citations",
+   "zh": "EndNote 引文"
+  },
+  {
+   "en": "Zotero export: %s (%s)",
+   "zh": "Zotero 导出文件：%s（%s）"
+  },
+  {
+   "en": "Zotero database: %s (%s)",
+   "zh": "Zotero 数据库：%s（%s）"
+  },
+  {
+   "en": "%s The citations are not linked to your Zotero items.",
+   "zh": "%s 引文不会链接到 Zotero 条目。"
+  },
+  {
+   "en": "  Several Zotero items could be %s; it is left unlinked.",
+   "zh": "  有多个 Zotero 条目可能是 %s；不链接它。"
+  },
+  {
+   "en": "data only",
+   "zh": "仅数据"
+  },
+  {
+   "en": "Linked to Zotero items: %d of %d%s",
+   "zh": "已链接到 Zotero 条目：%d / %d%s"
+  },
+  {
+   "en": " (found by %s)",
+   "zh": "（%s）"
+  },
+  {
+   "en": "  Note: %s matched %s whose export carries a citation key instead of the Zotero address, so %s not be linked (the Zotero data is used). Export without Better BibTeX, or remove the citation keys, to link them.",
+   "zh": "  注：%s对上了导出文件中带引用键（citation key）而不是 Zotero 地址的条目%.0s，所以无法链接%.0s（使用 Zotero 的数据）。不用 Better BibTeX 导出，或删掉引用键，就能链接。"
+  },
+  {
+   "en": "an item",
+   "zh": null
+  },
+  {
+   "en": "it could",
+   "zh": null
+  },
+  {
+   "en": "they could",
+   "zh": null
+  },
+  {
+   "en": "%s between the document and Zotero.",
+   "zh": "文档和 Zotero 之间有 %s。"
+  },
+  {
+   "en": "The Zotero items agree with the document data.",
+   "zh": "Zotero 条目与文档数据一致。"
+  },
+  {
+   "en": "  Likely reason: the references were edited in Zotero or in the other reference manager after the citations in Word were last updated. The converted document shows the document's data until you click Zotero > Refresh, which then uses the Zotero items. Correct whichever side is wrong before you refresh.",
+   "zh": "  可能的原因：在 Word 中最后一次更新引文之后，文献在 Zotero 或另一个文献管理软件中被修改过。点 Zotero > Refresh 之前，转换后的文档显示文档中的数据，刷新后使用 Zotero 条目。刷新前请先更正错误的一方。"
+  },
+  {
+   "en": "in citation %d, %s was \"show only in bibliography\"; it is now an uncited item of the Zotero bibliography (see Zotero > Add/Edit Bibliography).",
+   "zh": "第 %d 条引文中，%s 原是“只在参考文献表中显示”；现在它是 Zotero 参考文献表的未引用条目（见 Zotero > Add/Edit Bibliography）。"
+  },
+  {
+   "en": "citation %d hides the year; Zotero cannot, so the year will show.",
+   "zh": "第 %d 条引文隐藏了年份；Zotero 做不到，所以会显示年份。"
+  },
+  {
+   "en": "citation %d is in \"Author (Year)\" form with several references; Zotero shows it as a normal citation.",
+   "zh": "第 %d 条引文是含多篇文献的“Author (Year)”形式；Zotero 把它显示为普通引文。"
+  },
+  {
+   "en": "in citation %d, %s is \"show only in bibliography\"; Zotero can do that only for items in your library, so it becomes a normal citation. Run again with your Zotero export to link it, or delete it and use Zotero > Add/Edit Bibliography.",
+   "zh": "第 %d 条引文中，%s 是“只在参考文献表中显示”；Zotero 只能对库中的条目这样做，所以它变成普通引文。用 Zotero 导出文件再运行即可链接它，或删掉它并用 Zotero > Add/Edit Bibliography。"
+  },
+  {
+   "en": "citation %d (\"Author (Year)\" form) became two Zotero citations: the author, then the year with \"Omit Author\".",
+   "zh": "第 %d 条引文（“Author (Year)”形式）变成了两条 Zotero 引文：先是作者，再是“省略作者”的年份。"
+  },
+  {
+   "en": "%s from Word's source list %s uncited %s of the Zotero bibliography (Zotero > Add/Edit Bibliography lists %s).",
+   "zh": "Word 源列表中的 %s%.0s成为 Zotero 参考文献表的未引用条目%.0s（Zotero > Add/Edit Bibliography 会列出%.0s）。"
+  },
+  {
+   "en": "is an",
+   "zh": null
+  },
+  {
+   "en": "%s from Word's source list %s not in your Zotero library yet, and Zotero lists an uncited item in its bibliography only once the library has it: import the import file (it holds %s), then run this again on the original document.",
+   "zh": "Word 源列表中的 %s%.0s还不在 Zotero 库中，而 Zotero 只有在库中有某条目时，才会把它作为未引用条目列入参考文献表：请导入导入文件（其中有它们%.0s），然后对原文档再运行一次。"
+  },
+  {
+   "en": "the document has no bibliography, so the %s from Word's source list %s not listed anywhere; once you insert a Zotero bibliography, add %s with Zotero > Add/Edit Bibliography%s.",
+   "zh": "文档没有参考文献表，所以 Word 源列表中的 %s%.0s不会在任何地方列出；插入 Zotero 参考文献表后，用 Zotero > Add/Edit Bibliography 加上它们%.0s%s。"
+  },
+  {
+   "en": " (import the import file first: it holds those your library does not have)",
+   "zh": "（请先导入导入文件：其中有库中没有的那些）"
+  },
+  {
+   "en": "[%s:%s] Imported by %s from %s on %s",
+   "zh": null
+  },
+  {
+   "en": "Written: %s (%s %s)",
+   "zh": "已写出：%s（%s，%s）"
+  },
+  {
+   "en": "that the Zotero library does not have yet",
+   "zh": "Zotero 库中还没有"
+  },
+  {
+   "en": "not linked to your Zotero library",
+   "zh": "没有链接到 Zotero 库"
+  },
+  {
+   "en": "Next: open the new file in Word and click Zotero > Refresh; choose a style when asked.",
+   "zh": "下一步：在 Word 中打开新文件，点 Zotero > Refresh；被问到时选一个样式。"
+  },
+  {
+   "en": "\"%s\" (it holds most of this document's references)",
+   "zh": "“%s”（本文档的大部分文献都在其中）"
+  },
+  {
+   "en": "the library you want them in",
+   "zh": "要存放它们的库"
+  },
+  {
+   "en": "      To add the %s to Zotero: in Zotero's left pane first click %s, since Zotero imports into the library that is selected; then File > Import, choose the .json file. Then run this again with the same Word file: the citations are linked to those items. (Without this, the citations still work: Zotero uses the data stored in them.)",
+   "zh": "      要把这 %s加进 Zotero：先在 Zotero 左栏点 %s，因为 Zotero 会导入到选中的库；然后 文件 > 导入…，选 .json 文件。然后对同一个 Word 文件再运行一次：引文会链接到这些条目。（不做这一步，引文也能用：Zotero 使用其中存的数据。）"
+  },
+  {
+   "en": "      The citations work without your library (Zotero uses the data stored in them). To link them to your Zotero items, give Zotero's database and run again; import the .json file only for references that Zotero does not have, or it makes duplicates.",
+   "zh": "      不链接到 Zotero 库，引文也能用（Zotero 使用其中存的数据）。要链接到 Zotero 条目，请指定 Zotero 的数据库后再运行；只为 Zotero 中没有的文献导入 .json 文件，否则会产生重复条目。"
+  },
+  {
+   "en": "Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already have. Give the database (--zotero-db, or \"Zotero database\" in the window; Zotero shows its folder under Settings > Advanced > Files and Folders), or a CSL JSON export of your library.",
+   "zh": "没有找到 Zotero 的数据库（zotero.sqlite），所以引文无法链接到 Zotero 库中已有的条目，导入文件也包含了每篇文献：导入它会重复已有的条目。请指定数据库（--zotero-db，或窗口中的“Zotero 数据库”；Zotero 在 设置 > 高级 > 文件和文件夹 中显示它的文件夹），或提供 Zotero 库的 CSL JSON 导出文件。"
+  },
+  {
+   "en": "EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in Zotero, export the EndNote library as XML (File > Export), import that file into Zotero (File > Import), and run this again: the citations are then linked to those Zotero items.",
+   "zh": "EndNote 不会把 Abstract、Notes 和 Research Notes 字段存进 Word 文档，所以来自 EndNote 引文的文献没有这些内容。要在 Zotero 中有它们：把 EndNote 库导出为 XML（File > Export），在 Zotero 中导入这个文件（文件 > 导入…），再运行一次：引文就会链接到这些 Zotero 条目。"
+  },
+  {
+   "en": "  --tags: the references in the document have no keywords (EndNote or Citavi); no tag script written.",
+   "zh": "  --tags：文档中的文献没有关键词（EndNote 或 Citavi）；未写出标签脚本。"
+  },
+  {
+   "en": "Written: %s (keywords of %s)",
+   "zh": "已写出：%s（%s的关键词）"
+  },
+  {
+   "en": "      To add them as Zotero tags: %sin Zotero, Tools > Developer > Run JavaScript; paste the whole file; click Run. It only adds tags.",
+   "zh": "      要加成 Zotero 标签：%s在 Zotero 中用 工具 > 开发者 > 执行 JavaScript；粘贴整个文件；点“执行”。它只添加标签。"
+  },
+  {
+   "en": "first import the .json file; then ",
+   "zh": "先导入 .json 文件；然后"
+  },
+  {
+   "en": "/* Citeranto @VERSION@: adds the keywords (EndNote's, Citavi's) of the references cited in \"@DOC@\" to Zotero as tags.\n   In Zotero: Tools > Developer > Run JavaScript. Paste all of this, click Run (if there is a\n   \"Run as async function\" box, tick it). It changes nothing but tags, and running it twice does no harm. */\nconst tags = @TAGS@;\nlet tagged = 0, missing = 0;\nconst byMarker = {};\nfor (const lib of Zotero.Libraries.getAll()) {\n    const s = new Zotero.Search();\n    s.libraryID = lib.libraryID;\n    s.addCondition('extra', 'contains', '[citeranto:');\n    for (const item of await Zotero.Items.getAsync(await s.search())) {\n        const m = (item.getField('extra') || '').match(/\\[citeranto:([0-9a-f]{12})\\]/);\n        if (m) (byMarker[m[1]] = byMarker[m[1]] || []).push(item);\n    }\n}\nfor (const [key, list] of Object.entries(tags)) {\n    let items = [];\n    if (key.startsWith('marker:')) items = byMarker[key.slice(7)] || [];\n    else {\n        const item = await Zotero.URI.getURIItem(key.slice(4));\n        if (item) items = [item];\n    }\n    if (!items.length) missing++;\n    for (const item of items) {\n        let changed = false;\n        for (const t of list) changed = item.addTag(t) || changed;\n        if (changed) await item.saveTx();\n        tagged++;\n    }\n}\nreturn tagged + ' items tagged' + (missing ? '; ' + missing + ' references not found (import the Citeranto .json file first)' : '');\n",
+   "zh": "/* Citeranto @VERSION@：把“@DOC@”所引文献的关键词（EndNote 的、Citavi 的）加成 Zotero 标签。\n   在 Zotero 中：工具 > 开发者 > 执行 JavaScript。粘贴全部内容，点“执行”（如果有\n   “作为异步函数执行”复选框，请勾选）。它只改标签，运行两次也无妨。 */\nconst tags = @TAGS@;\nlet tagged = 0, missing = 0;\nconst byMarker = {};\nfor (const lib of Zotero.Libraries.getAll()) {\n    const s = new Zotero.Search();\n    s.libraryID = lib.libraryID;\n    s.addCondition('extra', 'contains', '[citeranto:');\n    for (const item of await Zotero.Items.getAsync(await s.search())) {\n        const m = (item.getField('extra') || '').match(/\\[citeranto:([0-9a-f]{12})\\]/);\n        if (m) (byMarker[m[1]] = byMarker[m[1]] || []).push(item);\n    }\n}\nfor (const [key, list] of Object.entries(tags)) {\n    let items = [];\n    if (key.startsWith('marker:')) items = byMarker[key.slice(7)] || [];\n    else {\n        const item = await Zotero.URI.getURIItem(key.slice(4));\n        if (item) items = [item];\n    }\n    if (!items.length) missing++;\n    for (const item of items) {\n        let changed = false;\n        for (const t of list) changed = item.addTag(t) || changed;\n        if (changed) await item.saveTx();\n        tagged++;\n    }\n}\nreturn '已给 ' + tagged + ' 个条目加了标签' + (missing ? '；' + missing + ' 篇文献没有找到（请先导入 Citeranto 的 .json 文件）' : '');\n"
+  },
+  {
+   "en": " et al.",
+   "zh": null
+  },
+  {
+   "en": "DOI: %s",
+   "zh": null
+  },
+  {
+   "en": "URL: %s",
+   "zh": null
+  },
+  {
+   "en": "source: %s",
+   "zh": null
+  },
+  {
+   "en": "collection-title: %s",
+   "zh": null
+  },
+  {
+   "en": "collection-number: %s",
+   "zh": null
+  },
+  {
+   "en": "Mendeley has it as Generic or Computer Program (CSL \"article\"), which Nature, Harvard and Chicago styles print as a preprint (\"Preprint at https://...\"); make it a Web Page in Mendeley (data, software) or a Book",
+   "zh": "Mendeley 中它是 Generic 或 Computer Program（CSL \"article\"），Nature、Harvard 和 Chicago 样式会把它印成预印本（“Preprint at https://...”）；请在 Mendeley 中改为 Web Page（数据、软件）或 Book"
+  },
+  {
+   "en": "its Volume and Issue in Mendeley hold the access date (EndNote keeps a web page's access date in its Volume and Number, and Mendeley imported them as such); Nature styles print \"vol. YEAR\". Clear both fields in Mendeley",
+   "zh": "它在 Mendeley 中的 Volume 和 Issue 存的是访问日期（EndNote 把网页的访问日期存在 Volume 和 Number 中，Mendeley 照此导入）；Nature 样式会印出“vol. 年份”。请在 Mendeley 中清空这两个字段"
+  },
+  {
+   "en": "the title in Mendeley has lost its italics",
+   "zh": "Mendeley 中的标题丢了斜体"
+  },
+  {
+   "en": "Mendeley has no journal abbreviation for it, so styles that abbreviate journal names print it in full",
+   "zh": "Mendeley 中没有它的期刊缩写，所以缩写期刊名的样式会印出全名"
+  },
+  {
+   "en": "the journal name in full",
+   "zh": "期刊全名"
+  },
+  {
+   "en": "the title without its italics",
+   "zh": "没有斜体的标题"
+  },
+  {
+   "en": "\"Preprint at\" (Generic in Mendeley)",
+   "zh": "“Preprint at”（Mendeley 中为 Generic）"
+  },
+  {
+   "en": "\"vol. YEAR\" (an access date)",
+   "zh": "“vol. 年份”（访问日期）"
+  },
+  {
+   "en": "  Note: %s in %s %s by this program, not by Mendeley (a file this program wrote?); %s not used.",
+   "zh": "  注：%s（在 %s 中）的 id 是本程序而不是 Mendeley 生成的%.0s（是本程序写出的文件？）；不使用%.0s。"
+  },
+  {
+   "en": "has an id made",
+   "zh": null
+  },
+  {
+   "en": "have ids made",
+   "zh": null
+  },
+  {
+   "en": "%s has no Mendeley Cite citations, so it gives no Mendeley ids. Give a Word file in which the references were inserted with Mendeley Cite (References > Mendeley Cite).",
+   "zh": "%s 中没有 Mendeley Cite 引文，所以提供不了 Mendeley id。请提供一个用 Mendeley Cite 插入过文献的 Word 文件（引用 > Mendeley Cite）。"
+  },
+  {
+   "en": "%s holds something other than paragraphs (a table, text box or content control). Move it out of the bibliography in Word, save, and run again.",
+   "zh": "%s中有段落以外的内容（表格、文本框或内容控件）。请在 Word 中把它移出参考文献表，保存后再运行。"
+  },
+  {
+   "en": "<%s:property name=\"%s\" value=\"%s\"/>",
+   "zh": null
+  },
+  {
+   "en": "The document's add-in list (%s) has an unusual form; nothing was written.",
+   "zh": "文档的加载项列表（%s）形式不寻常；未写出任何文件。"
+  },
+  {
+   "en": "Give one Mendeley export, not two (%s and %s).",
+   "zh": "请只提供一个 Mendeley 导出文件，不要两个（%s 和 %s）。"
+  },
+  {
+   "en": "A BibTeX export cannot be read. In Mendeley Reference Manager, export the library as EndNote XML (or RIS) instead: File > Export All.",
+   "zh": "无法读取 BibTeX 导出文件。请在 Mendeley Reference Manager 中改为把库导出为 EndNote XML（或 RIS）：File > Export All。"
+  },
+  {
+   "en": "The citations are Mendeley Cite citations already: there is nothing to convert.",
+   "zh": "这些引文已经是 Mendeley Cite 引文：没有可转换的。"
+  },
+  {
+   "en": "Zotero, EndNote, Mendeley Desktop, Citavi or Word citations",
+   "zh": "Zotero、EndNote、Mendeley Desktop、Citavi 或 Word 引文"
+  },
+  {
+   "en": "from Mendeley Cite citations already in the document",
+   "zh": "来自文档中已有的 Mendeley Cite 引文"
+  },
+  {
+   "en": "citation %d was edited by hand (\"%s\"); it keeps that text as a Mendeley Cite \"manual override\", so Mendeley Cite will not change it.",
+   "zh": "第 %d 条引文被手动修改过（“%s”）；它以 Mendeley Cite 的“manual override”保留这段文字，所以 Mendeley Cite 不会改它。"
+  },
+  {
+   "en": "Mendeley Cite cannot list a reference that is not cited in the text, so the %s from Word's source list %s not in the new bibliography; the import file holds %s (unless your Mendeley library has %s already). To have %s in the bibliography, cite %s in the text.",
+   "zh": "Mendeley Cite 不能列出正文中没有引用的文献，所以 Word 源列表中的 %s%.0s不在新的参考文献表中；导入文件中有它们%.0s（除非 Mendeley 库中已有%.0s）。要让它们%.0s出现在参考文献表中，请在正文中引用%.0s。"
+  },
+  {
+   "en": "%s in the Zotero bibliography %s not cited in the text; Mendeley Cite lists only cited references, so %s out when it updates the bibliography.",
+   "zh": "Zotero 参考文献表中有 %s%.0s在正文中未被引用；Mendeley Cite 只列出被引用的文献，所以更新参考文献表时会去掉它们%.0s。"
+  },
+  {
+   "en": "it drops",
+   "zh": null
+  },
+  {
+   "en": "they drop",
+   "zh": null
+  },
+  {
+   "en": "%s in the Zotero bibliography %s edited by hand; Mendeley Cite writes %s afresh when it updates the bibliography.",
+   "zh": "Zotero 参考文献表中有 %s%.0s被手动修改过；Mendeley Cite 更新参考文献表时会重写它们%.0s。"
+  },
+  {
+   "en": "%s left out of the Zotero bibliography by hand %s back when Mendeley Cite updates it.",
+   "zh": "从 Zotero 参考文献表中手动去掉的 %s会在 Mendeley Cite 更新时回来%.0s。"
+  },
+  {
+   "en": "the Mendeley Cite citations already in the document stay as they are.",
+   "zh": "文档中已有的 Mendeley Cite 引文保持不变。"
+  },
+  {
+   "en": "Mendeley Cite keeps this document's style, \"%s\".",
+   "zh": "Mendeley Cite 保留本文档的样式“%s”。"
+  },
+  {
+   "en": "Mendeley Cite is set to \"APA 7th edition\" in the new file%s. If you want another style, choose it in Mendeley Cite > Citation Settings; that formats every citation and the bibliography again.",
+   "zh": "新文件中 Mendeley Cite 设为“APA 7th edition”%s。想要别的样式，请在 Mendeley Cite > Citation Settings 中选择；这会重新排版每条引文和参考文献表。"
+  },
+  {
+   "en": " (the document was in \"%s\")",
+   "zh": "（文档原来用的是“%s”）"
+  },
+  {
+   "en": "from the links of Mendeley Desktop citations",
+   "zh": "来自 Mendeley Desktop 引文中的链接"
+  },
+  {
+   "en": "Mendeley Cite citations in %s: %s",
+   "zh": "%s 中的 Mendeley Cite 引文：%s"
+  },
+  {
+   "en": "  Several Mendeley references could be %s; it is left unlinked.",
+   "zh": "  有多篇 Mendeley 文献可能是 %s；不链接它。"
+  },
+  {
+   "en": "found in %s by %s",
+   "zh": "在 %s 中找到（%s）"
+  },
+  {
+   "en": "  Note: %s in your Mendeley library more than once (%s); the citations use one of each. If you merge such duplicates in Mendeley, it keeps one of them and removes the others: insert the references into %s again after merging, and run again, so that no citation points to a reference Mendeley removed.",
+   "zh": "  注：%s在 Mendeley 库中出现了不止一次（%s）；引文各用其中一条。如果在 Mendeley 中合并这些重复文献，它会保留一条、删掉其余的：合并后请把这些文献重新插入 %s，再运行一次，以免引文指向被 Mendeley 删掉的文献。"
+  },
+  {
+   "en": "  Note: %s and %s both match the same Mendeley reference; the second is left unlinked.",
+   "zh": "  注：%s 和 %s 都对上同一篇 Mendeley 文献；第二篇不链接。"
+  },
+  {
+   "en": "%s: %d of %d%s",
+   "zh": "%s：%d / %d%s"
+  },
+  {
+   "en": "Found in your Mendeley library",
+   "zh": "在 Mendeley 库中找到"
+  },
+  {
+   "en": "Linked to Mendeley references",
+   "zh": "已链接到 Mendeley 文献"
+  },
+  {
+   "en": " (%s)",
+   "zh": "（%s）"
+  },
+  {
+   "en": "      %s: %s",
+   "zh": "      %s：%s"
+  },
+  {
+   "en": "in Mendeley",
+   "zh": "在 Mendeley 中"
+  },
+  {
+   "en": "in the bibliography",
+   "zh": "在参考文献表中"
+  },
+  {
+   "en": "%s between the document and Mendeley. %s",
+   "zh": "文档和 Mendeley 之间有 %s。%s"
+  },
+  {
+   "en": "The converted citations keep the document's data (--keep-document-data).",
+   "zh": "转换后的引文保留文档中的数据（--keep-document-data）。"
+  },
+  {
+   "en": "The converted citations use the Mendeley data, as Mendeley Cite would; correct whichever side is wrong.",
+   "zh": "转换后的引文像 Mendeley Cite 那样使用 Mendeley 的数据；请更正错误的一方。"
+  },
+  {
+   "en": "The Mendeley references agree with the document data.",
+   "zh": "Mendeley 文献与文档数据一致。"
+  },
+  {
+   "en": "  With Mendeley's data the bibliography will show: %s.",
+   "zh": "  用 Mendeley 的数据，参考文献表会显示：%s。"
+  },
+  {
+   "en": "  To avoid it: correct these references in Mendeley (Refresh References in Mendeley Cite brings the corrections in); or delete them in Mendeley, run this program on the document without the second file (its import file then holds every reference, written so that Mendeley keeps more), import that file, insert them again into the Mendeley Cite file and run again; or keep this document's data instead (--keep-document-data, or \"this document's, not linked\" in the window).",
+   "zh": "  避免的办法：在 Mendeley 中更正这些文献（在 Mendeley Cite 中点 Refresh References 会带入更正）；或在 Mendeley 中删除它们，对文档运行本程序但不给第二个文件（导入文件就会包含每篇文献，并按让 Mendeley 保留更多数据的方式写出），导入这个文件，在 Mendeley Cite 文件中重新插入它们，再运行；或改为保留本文档的数据（--keep-document-data，或窗口中的“本文档的，不链接”）。"
+  },
+  {
+   "en": "No references were found in %s.",
+   "zh": "%s 中没有找到任何文献。"
+  },
+  {
+   "en": "Mendeley export: %s (%s, %s)",
+   "zh": "Mendeley 导出文件：%s（%s，%s）"
+  },
+  {
+   "en": "Already in your Mendeley library: %d of %d%s; not in it: %d",
+   "zh": "已在 Mendeley 库中：%d / %d%s；不在库中：%d"
+  },
+  {
+   "en": " (%d linked, %d found in the export by %s)",
+   "zh": "（%d 条已链接，%d 条在导出文件中找到：%s）"
+  },
+  {
+   "en": "Not in your Mendeley library:",
+   "zh": "不在 Mendeley 库中："
+  },
+  {
+   "en": "citation %d showed only the author (\"%s\"); Mendeley Cite has no such citation, so it stays as plain text.",
+   "zh": "第 %d 条引文只显示作者（“%s”）；Mendeley Cite 没有这种引文，所以它保留为纯文本。"
+  },
+  {
+   "en": "citation %d shows only the author of %s; Mendeley Cite may show the whole citation when it updates it.",
+   "zh": "第 %d 条引文只显示 %s 的作者；Mendeley Cite 更新它时可能会显示整条引文。"
+  },
+  {
+   "en": "in citation %d, %s was \"show only in bibliography\"; Mendeley Cite has no such option, so it is now cited in the text (delete it there if you do not want it; it then leaves the bibliography too).",
+   "zh": "第 %d 条引文中，%s 原是“只在参考文献表中显示”；Mendeley Cite 没有这个选项，所以它现在在正文中被引用（不需要就在正文中删掉它；它也会随之离开参考文献表）。"
+  },
+  {
+   "en": "citation %d hides the year; Mendeley Cite cannot, so the year will show.",
+   "zh": "第 %d 条引文隐藏了年份；Mendeley Cite 做不到，所以会显示年份。"
+  },
+  {
+   "en": "citation %d showed no text; it shows \"%s\" until Mendeley Cite formats it.",
+   "zh": "第 %d 条引文原来没有文字；在 Mendeley Cite 排版之前，它显示“%s”。"
+  },
+  {
+   "en": "citation %d (\"Author (Year)\" form): the name is now text, followed by a citation without the author.",
+   "zh": "第 %d 条引文（“Author (Year)”形式）：姓名现在是普通文字，后面跟一条不显示作者的引文。"
+  },
+  {
+   "en": "  Note: the document %s; the old %s bibliography stays as plain text. Delete it in Word.",
+   "zh": "  注：文档%s；旧的 %s 参考文献表保留为纯文本。请在 Word 中删除它。"
+  },
+  {
+   "en": "already has a Mendeley Cite bibliography",
+   "zh": "已有一个 Mendeley Cite 参考文献表"
+  },
+  {
+   "en": "has more than one bibliography",
+   "zh": "有不止一个参考文献表"
+  },
+  {
+   "en": "A converted citation does not read back; nothing was written. Please report this.",
+   "zh": "有一条转换后的引文读不回来；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "The converted document did not pass its own check (%d old citation fields left; %d of %d Mendeley Cite citations); nothing was written. Please report this.",
+   "zh": "转换后的文档没有通过自身核对（剩下 %d 个旧引文域；Mendeley Cite 引文 %d / %d）；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "Written: %s (%s)",
+   "zh": "已写出：%s（%s）"
+  },
+  {
+   "en": "Written: %s (%s %s, in EndNote XML: %s)",
+   "zh": "已写出：%s（%s，%s；EndNote XML 格式：%s）"
+  },
+  {
+   "en": "that your Mendeley library does not have",
+   "zh": "Mendeley 库中没有"
+  },
+  {
+   "en": "not found in %s",
+   "zh": "在 %s 中没有找到"
+  },
+  {
+   "en": "not linked to your Mendeley library",
+   "zh": "没有链接到 Mendeley 库"
+  },
+  {
+   "en": "Nothing to import: your Mendeley library has every reference.",
+   "zh": "不需要导入：Mendeley 库中已有每一篇文献。"
+  },
+  {
+   "en": "Next: 1. Word: open %s; References > Mendeley Cite (sign in). Click a citation: Mendeley Cite shows its references. To format everything again, choose a style in Citation Settings, or More > Refresh References.",
+   "zh": "下一步：1. Word：打开 %s；引用 > Mendeley Cite（登录）。点一条引文：Mendeley Cite 会显示它的文献。要重新排版全部内容，在 Citation Settings 中选样式，或点 More > Refresh References。"
+  },
+  {
+   "en": "      %d. Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose %s. It holds only the %s your library does not have, so nothing is listed twice.",
+   "zh": "      %d. Mendeley Reference Manager：+ Add references > Import library > EndNote XML；选 %s。其中只有库中没有的 %s，所以不会重复。"
+  },
+  {
+   "en": "      %d. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose %s. Not for references it already has: they would be listed twice. To have only the missing ones in this file, export your Mendeley library (File > Export All > EndNote XML) and give that file too (--mendeley-export, or \"Mendeley export\" in the window). Mendeley cannot read .json files.",
+   "zh": "      %d. 如果 Mendeley 库中还没有这些文献：Mendeley Reference Manager：+ Add references > Import library > EndNote XML；选 %s。库中已有的文献不要导入，否则会重复。要让这个文件只含缺少的文献，请导出 Mendeley 库（File > Export All > EndNote XML），并一起提供这个文件（--mendeley-export，或窗口中的“Mendeley 导出文件”）。Mendeley 不能读取 .json 文件。"
+  },
+  {
+   "en": "      The citations keep this document's data (--keep-document-data): Mendeley Cite formats them from it, and Refresh References does not change them. If you cite one of these references again from your library, Mendeley Cite lists it a second time in the bibliography.",
+   "zh": "      引文保留本文档的数据（--keep-document-data）：Mendeley Cite 据此排版，Refresh References 不会改变它们。如果从库中再次引用其中某篇文献，Mendeley Cite 会在参考文献表中把它列第二次。"
+  },
+  {
+   "en": "      %s not linked to your Mendeley library; Mendeley Cite formats %s from the data stored in the document.",
+   "zh": "      %s没有链接到 Mendeley 库；Mendeley Cite 用文档中存的数据排版它们%.0s。"
+  },
+  {
+   "en": "      %d. To link %s to your Mendeley references (optional)%s: in a new Word document insert %s with Mendeley Cite (tick %s, Insert citation), save it, and run this again with that file as the second file.",
+   "zh": "      %d. 要把它们%.0s链接到 Mendeley 库中的文献（可选）%s：在一个新的 Word 文档中用 Mendeley Cite 插入它们%.0s（勾选它们%.0s，点 Insert citation），保存，再把这个文件作为第二个文件运行一次。"
+  },
+  {
+   "en": ", once your library has %s",
+   "zh": "，待库中有了它们%.0s"
+  },
+  {
+   "en": "them all",
+   "zh": null
+  },
+  {
+   "en": "EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in Mendeley, export the EndNote library as XML (File > Export) and import that file into Mendeley instead of the import file written here.",
+   "zh": "EndNote 不会把 Abstract、Notes 和 Research Notes 字段存进 Word 文档，所以来自 EndNote 引文的文献没有这些内容。要在 Mendeley 中有它们：把 EndNote 库导出为 XML（File > Export），在 Mendeley 中导入这个文件，而不是这里写出的导入文件。"
+  },
+  {
+   "en": "The document's source list (%s) has an unusual form; nothing was written.",
+   "zh": "文档的源列表（%s）形式不寻常；未写出任何文件。"
+  },
+  {
+   "en": "Word keeps its own copy of each reference in the document (References > Manage Sources): it is not linked to Zotero, EndNote or Mendeley, so corrections there do not reach it.",
+   "zh": "Word 在文档中保存每篇文献的副本（引用 > 管理源）：它不链接 Zotero、EndNote 或 Mendeley，所以在那里的更正不会同步过来。"
+  },
+  {
+   "en": "The citations are Word's own citations already: there is nothing to convert.",
+   "zh": "这些引文已经是 Word 自带引文：没有可转换的。"
+  },
+  {
+   "en": "Zotero, EndNote, Mendeley or Citavi citations",
+   "zh": "Zotero、EndNote、Mendeley 或 Citavi 引文"
+  },
+  {
+   "en": "  %s only in the bibliography%s",
+   "zh": "  %s只在参考文献表中显示%s"
+  },
+  {
+   "en": " (left out: --no-uncited)",
+   "zh": "（不带：--no-uncited）"
+  },
+  {
+   "en": "citation %d was edited by hand (\"%s\"); Word writes it afresh when it updates the citations, so redo the edit if you still need it.",
+   "zh": "第 %d 条引文被手动修改过（“%s”）；Word 更新引文时会重写它，如果仍需要这处修改，请重做。"
+  },
+  {
+   "en": "%s in the Zotero bibliography %s not cited in the text; the document holds only %s Zotero address, not %s data, so %s not in Word's source list (add %s in Word: References > Manage Sources).",
+   "zh": "Zotero 参考文献表中有 %s%.0s在正文中未被引用；文档只存了它们%.0s的 Zotero 地址，没有它们%.0s的数据，所以它们%.0s不在 Word 的源列表中（请在 Word 中加上%.0s：引用 > 管理源）。"
+  },
+  {
+   "en": "%s in the Zotero bibliography %s edited by hand; Word writes the bibliography afresh.",
+   "zh": "Zotero 参考文献表中有 %s%.0s被手动修改过；Word 会重写参考文献表。"
+  },
+  {
+   "en": "%s left out of the Zotero bibliography by hand %s back in Word's bibliography.",
+   "zh": "从 Zotero 参考文献表中手动去掉的 %s会回到 Word 的参考文献表中%.0s。"
+  },
+  {
+   "en": "%s only in the bibliography (%s) %s into Word's source list without a citation: Word's bibliography lists every source in that list.",
+   "zh": "%s只在参考文献表中显示（%s），它们进入 Word 的源列表但没有引文%.0s：Word 的参考文献表会列出该列表中的每个源。"
+  },
+  {
+   "en": "the document's own Word citations stay as they are.",
+   "zh": "文档中原有的 Word 引文保持不变。"
+  },
+  {
+   "en": "%s already in the document's source list; %s citations use %s.",
+   "zh": "%s已在文档的源列表中；相应的引文使用它们%.0s%.0s。"
+  },
+  {
+   "en": "Article in a Periodical",
+   "zh": null
+  },
+  {
+   "en": "Document From Internet Site",
+   "zh": null
+  },
+  {
+   "en": "Electronic Source",
+   "zh": null
+  },
+  {
+   "en": "Sound Recording",
+   "zh": null
+  },
+  {
+   "en": "Word has no source type of their own for these, so they get the nearest one: %s.",
+   "zh": "Word 没有这些文献自己的源类型，所以用最接近的：%s。"
+  },
+  {
+   "en": ", with its type (\"PhD thesis\") saying that it is a thesis",
+   "zh": "，其类型（“PhD thesis”）表明它是学位论文"
+  },
+  {
+   "en": "Word's source list has no place for these, so they are left out: %s.",
+   "zh": "Word 的源列表中没有这些内容的位置，所以不带：%s。"
+  },
+  {
+   "en": "Word keeps a title as plain text, so the italics inside %s are gone; Word's styles set the italics of whole titles themselves.",
+   "zh": "Word 把标题保存为纯文本，所以 %s中的斜体会丢失；整个标题是否斜体由 Word 的样式决定。"
+  },
+  {
+   "en": "citation %d showed only the author (\"%s\"); Word has no such citation, so it stays as plain text.",
+   "zh": "第 %d 条引文只显示作者（“%s”）；Word 没有这种引文，所以它保留为纯文本。"
+  },
+  {
+   "en": "citation %d shows only the author of %s; Word has no such citation, so it is a normal citation.",
+   "zh": "第 %d 条引文只显示 %s 的作者；Word 没有这种引文，所以它是普通引文。"
+  },
+  {
+   "en": "citation %d showed no text; it shows \"%s\" until Word updates it.",
+   "zh": "第 %d 条引文原来没有文字；在 Word 更新之前，它显示“%s”。"
+  },
+  {
+   "en": "citation %d has %d references, more than one Word citation can hold (Word reads 10 switches in a field, and each reference after the first needs one): it is now %d Word citations side by side, which Word formats one after the other, such as \"(...) (...)\".",
+   "zh": "第 %d 条引文有 %d 篇文献，多于一个 Word 引文能容纳的数量（Word 的一个域只读 10 个开关，第一篇之后的每篇文献都要占一个）：它现在是 %d 个相邻的 Word 引文，Word 依次排成“(...) (...)”。"
+  },
+  {
+   "en": "already has a Word bibliography, which lists the new sources too",
+   "zh": "已有一个 Word 参考文献表，它也会列出新的源"
+  },
+  {
+   "en": "  Note: the document has no bibliography: insert one in Word where you want it (References > Bibliography).",
+   "zh": "  注：文档没有参考文献表：请在 Word 中需要的位置插入一个（引用 > 书目）。"
+  },
+  {
+   "en": "The converted document did not read back (%d of %d Word citations%s); nothing was written. Please report this.",
+   "zh": "转换后的文档读回时出错（Word 引文 %d / %d%s）；未写出任何文件。请报告此问题。"
+  },
+  {
+   "en": "Written: %s (%s; %s in its source list)",
+   "zh": "已写出：%s（%s；源列表中有 %s）"
+  },
+  {
+   "en": "Next: open %s in Word. References > Style: choose your style; Word then formats every citation and the bibliography in it (if that style is chosen already, press Ctrl+A and then F9 to update them). The references are under References > Manage Sources (Current List); copy them to the Master List there to cite them in other documents too.",
+   "zh": "下一步：在 Word 中打开 %s。引用 > 样式：选择样式；Word 随即排版其中的每条引文和参考文献表（如果已选中该样式，按 Ctrl+A 再按 F9 更新）。这些文献在 引用 > 管理源（当前列表）中；把它们复制到那里的主列表，在其他文档中也能引用。"
+  },
+  {
+   "en": "Compared: A = %s",
+   "zh": "比较：A = %s"
+  },
+  {
+   "en": "          B = %s",
+   "zh": "      B = %s"
+  },
+  {
+   "en": "No bibliography found in %s. Let the reference manager update the citations and bibliography, save, and compare again.",
+   "zh": "%s 中没有找到参考文献表。请让文献管理软件更新引文和参考文献表，保存后再比较。"
+  },
+  {
+   "en": "Bibliography: A has %s, B has %s.",
+   "zh": "参考文献表：A 有 %s，B 有 %s。"
+  },
+  {
+   "en": "  %d read the same; %d differ only in capitals, punctuation or spacing; %d have the same words in another order; %d have different words.",
+   "zh": "  %d 条完全相同；%d 条只有大小写、标点或空格不同；%d 条字词相同但顺序不同；%d 条字词不同。"
+  },
+  {
+   "en": "  Order: %s in another place in B (first: A %d = B %d).",
+   "zh": "  顺序：%s在 B 中的位置不同（第一处：A %d = B %d）。"
+  },
+  {
+   "en": "  Order: the same.",
+   "zh": "  顺序：相同。"
+  },
+  {
+   "en": "  Only in A: %d. %s",
+   "zh": "  只在 A 中：%d. %s"
+  },
+  {
+   "en": "  Only in B: %d. %s",
+   "zh": "  只在 B 中：%d. %s"
+  },
+  {
+   "en": "Different words (style differences show up here too, e.g. \"et al.\" or a DOI written as a link):",
+   "zh": "字词不同（样式差异也会显示在这里，如“et al.”或写成链接的 DOI）："
+  },
+  {
+   "en": "  A %d / B %d: %s",
+   "zh": "  A %d / B %d：%s"
+  },
+  {
+   "en": "      only in A: %s",
+   "zh": "      只在 A 中：%s"
+  },
+  {
+   "en": "      only in B: %s",
+   "zh": "      只在 B 中：%s"
+  },
+  {
+   "en": "Citations in the text: A has %d, B has %d.",
+   "zh": "正文中的引文：A 有 %d 条，B 有 %d 条。"
+  },
+  {
+   "en": "  They read the same.",
+   "zh": "  它们完全相同。"
+  },
+  {
+   "en": "  %d: A \"%s\"  B \"%s\"",
+   "zh": "  %d：A“%s”  B“%s”"
+  },
+  {
+   "en": "  … %d more",
+   "zh": "  …… 还有 %d 条"
+  },
+  {
+   "en": "  … (%d more lines in the report; or run with --all)",
+   "zh": "  ……（报告中还有 %d 行；或用 --all 运行）"
+  },
+  {
+   "en": "  (The report could not be saved: %s)",
+   "zh": "  （无法保存报告：%s）"
+  },
+  {
+   "en": "Convert to EndNote  -  from Zotero, Mendeley, Citavi (experimental) or Word's own citations",
+   "zh": "转成 EndNote  -  来自 Zotero、Mendeley、Citavi（试验性）或 Word 自带引文"
+  },
+  {
+   "en": "Convert to Zotero  -  from EndNote, Mendeley, Citavi (experimental) or Word's own citations",
+   "zh": "转成 Zotero  -  来自 EndNote、Mendeley、Citavi（试验性）或 Word 自带引文"
+  },
+  {
+   "en": "Convert to Mendeley  -  from Zotero, EndNote, Mendeley Desktop, Citavi (experimental) or Word's own citations",
+   "zh": "转成 Mendeley  -  来自 Zotero、EndNote、Mendeley Desktop、Citavi（试验性）或 Word 自带引文"
+  },
+  {
+   "en": "Convert to Word's own citations  -  from Zotero, EndNote, Mendeley or Citavi (experimental)",
+   "zh": "转成 Word 自带引文  -  来自 Zotero、EndNote、Mendeley 或 Citavi（试验性）"
+  },
+  {
+   "en": "compare",
+   "zh": null
+  },
+  {
+   "en": "Compare the bibliographies of two Word files",
+   "zh": "比较两个 Word 文件的参考文献表"
+  },
+  {
+   "en": "inspect",
+   "zh": null
+  },
+  {
+   "en": "Show what is in a Word file, reference by reference",
+   "zh": "逐篇列出 Word 文件中的文献"
+  },
+  {
+   "en": "Writes EndNote's temporary citations, {Smith, 2020 #12}, which EndNote formats in any style, and the first time a file to import into EndNote. Reads Zotero, Mendeley (Desktop and Cite), Citavi and Word's own citations (made with References > Insert Citation in Word).",
+   "zh": "写出 EndNote 的临时引文 {Smith, 2020 #12}（EndNote 可按任何样式排版），第一次运行时还写出一个导入 EndNote 的文件。可读取 Zotero、Mendeley（Desktop 和 Cite）、Citavi 和 Word 自带引文（在 Word 中用“引用 > 插入引文”插入的）。"
+  },
+  {
+   "en": "Writes Zotero citations, linked to the items your Zotero library already has, and a file to import the others. Reads EndNote (formatted by EndNote), Mendeley, Citavi and Word's own citations.",
+   "zh": "写出 Zotero 引文，链接到 Zotero 库中已有的条目，并写出一个导入其余文献的文件。可读取 EndNote（已由 EndNote 排版）、Mendeley、Citavi 和 Word 自带引文。"
+  },
+  {
+   "en": "Writes citations for Mendeley Cite (References > Mendeley Cite in Word) and a file to import into Mendeley Reference Manager. Reads Zotero, EndNote, Mendeley Desktop, Citavi and Word's own citations.",
+   "zh": "写出供 Mendeley Cite（Word 中的“引用 > Mendeley Cite”）使用的引文，以及一个导入 Mendeley Reference Manager 的文件。可读取 Zotero、EndNote、Mendeley Desktop、Citavi 和 Word 自带引文。"
+  },
+  {
+   "en": "Writes Word's own citations (References > Insert Citation) and puts the references into the document's source list (References > Manage Sources), so that Word itself formats them: no reference manager is needed afterwards.\nLimits: Word has 17 source types, so laws, data sets, software, letters and the like become \"Miscellaneous\" or \"Electronic Source\"; its source list has no place for abstracts, keywords, series or journal abbreviations; titles are plain text there (no italics inside a title); Word has a dozen styles of its own (APA 6th, Chicago, GB7714-2005, IEEE, MLA 7th, ...); and the references are copies in the document, no longer linked to Zotero, EndNote or Mendeley. The run lists what each reference loses.",
+   "zh": "写出 Word 自带引文（引用 > 插入引文），并把文献放进文档的源列表（引用 > 管理源），由 Word 自己排版：之后不再需要文献管理软件。\n限制：Word 只有 17 种源类型，所以法规、数据集、软件、信件等会变成“杂项”或“电子源（Electronic Source）”；源列表中没有摘要、关键词、丛书和期刊缩写的位置；标题在那里是纯文本（标题中没有斜体）；Word 自带十来种样式（APA 第 6 版、Chicago、GB7714-2005、IEEE、MLA 第 7 版……）；文献是文档中的副本，不再链接 Zotero、EndNote 或 Mendeley。运行时会列出每篇文献丢失的内容。"
+  },
+  {
+   "en": "Compares the bibliographies and citations of two Word files, entry by entry: for example the original and the converted file.",
+   "zh": "逐条比较两个 Word 文件的参考文献表和引文：例如原文件和转换后的文件。"
+  },
+  {
+   "en": "Lists the citations and references of a Word file, reference by reference. Changes nothing.",
+   "zh": "逐篇列出 Word 文件中的引文和文献。不做任何修改。"
+  },
+  {
+   "en": "Each citation is linked to the reference in your Mendeley library, as if you had inserted it with Mendeley Cite: it shows Mendeley's data, and More > Refresh References brings in later corrections.\nLimits: what Mendeley cannot store is gone from the citations. Mendeley has no Dataset or Software type (as Generic, Nature-type styles print them as preprints), and its import drops access dates and some other fields; italics in titles it keeps only as <i>...</i> tags (option below). The run lists, reference by reference, what Mendeley's data will change.\nNeeds the Word file with Mendeley Cite citations (above); references not found in it stay unlinked.",
+   "zh": "每条引文都链接到 Mendeley 库中的文献，就像用 Mendeley Cite 插入的一样：显示 Mendeley 的数据，More > Refresh References 会带入以后的更正。\n限制：Mendeley 存不下的内容会从引文中消失。Mendeley 没有 Dataset 或 Software 类型（作为 Generic，Nature 类样式会印成预印本），它的导入会丢掉访问日期和其他一些字段；标题中的斜体只能存成 <i>...</i> 标签（见下面的选项）。运行时会逐篇列出 Mendeley 的数据会改变什么。\n需要含 Mendeley Cite 引文的 Word 文件（上面）；在其中找不到的文献不链接。"
+  },
+  {
+   "en": "keep",
+   "zh": null
+  },
+  {
+   "en": "The citations keep the reference data this document has (types, access dates, italics...). Mendeley Cite formats them from it, and you can still change the style.\nLimits: Refresh References does not update them, and if you cite one of these references again from your library, Mendeley Cite takes it for another reference and lists it twice in the bibliography.",
+   "zh": "引文保留本文档的文献数据（类型、访问日期、斜体……）。Mendeley Cite 据此排版，仍可以换样式。\n限制：Refresh References 不会更新它们；如果从库中再次引用其中某篇文献，Mendeley Cite 会把它当作另一篇，在参考文献表中列两次。"
+  },
+  {
+   "en": "italics",
+   "zh": null
+  },
+  {
+   "en": "Mendeley keeps italics in a title only as <i>...</i> typed into the title. Mendeley Cite prints them in italics in Word, but Mendeley's own list shows the tags.\nUntick to import plain titles: a clean list in Mendeley, but no italics in those titles in Word.",
+   "zh": "Mendeley 只能把标题中的斜体存成标题里的 <i>...</i>。Mendeley Cite 在 Word 中排成斜体，但 Mendeley 自己的列表会显示这些标签。\n取消勾选则导入纯文本标题：Mendeley 中列表整洁，但这些标题在 Word 中没有斜体。"
+  },
+  {
+   "en": "mexp",
+   "zh": null
+  },
+  {
+   "en": "Optional. An export of your Mendeley library (Mendeley Reference Manager: File > Export All > EndNote XML, or RIS). With it, the import file holds only the references your library does not have, so nothing is listed twice.",
+   "zh": "可选。Mendeley 库的导出文件（Mendeley Reference Manager：File > Export All > EndNote XML，或 RIS）。有了它，导入文件只含库中没有的文献，不会重复。"
+  },
+  {
+   "en": "record_only",
+   "zh": null
+  },
+  {
+   "en": "Writes {#12} instead of {Smith, 2020 #12}. In an author-date style EndNote then shows nothing in the text, so use this only with a numbered style.",
+   "zh": "写 {#12} 而不是 {Smith, 2020 #12}。在著者-出版年样式中 EndNote 会在正文里什么也不显示，所以只在编号样式中使用。"
+  },
+  {
+   "en": "place_bib",
+   "zh": null
+  },
+  {
+   "en": "Leaves an empty EndNote bibliography field where the old bibliography was, so that EndNote puts its bibliography there and not at the end of the document.",
+   "zh": "在原参考文献表处留一个空的 EndNote 参考文献表域，EndNote 就会把参考文献表放在那里，而不是文档末尾。"
+  },
+  {
+   "en": "strict",
+   "zh": null
+  },
+  {
+   "en": "Writes no converted file if any reference differs between the document and the library; the run still lists the differences.",
+   "zh": "只要有文献在文档和库之间不一致，就不写转换后的文件；运行时仍会列出差异。"
+  },
+  {
+   "en": "Reads the document and reports what it would do, but writes no files.",
+   "zh": "读取文档并报告会做什么，但不写任何文件。"
+  },
+  {
+   "en": "Word's bibliography lists every source in the document's source list (References > Manage Sources), cited or not. Ticked, the uncited ones come along: EndNote shows them only in the bibliography; Zotero lists them as uncited items of its bibliography once your Zotero library has them (the import file holds the others); Mendeley gets them in its import file, but Mendeley Cite cannot list a reference that is not cited.\nUnticked, they are left out.",
+   "zh": "Word 的参考文献表列出文档源列表（引用 > 管理源）中的每个源，无论是否被引用。勾选时，未引用的也一并带过去：到 EndNote 只在参考文献表中显示；到 Zotero，一旦 Zotero 库有它们，就作为参考文献表的未引用条目（其余的在导入文件中）；到 Mendeley 写进导入文件，但 Mendeley Cite 不能列出未被引用的文献。\n不勾选则不带。"
+  },
+  {
+   "en": "Word's own citations standing side by side, with only spaces between them, such as \"(Smith, 2020) (Lee, 2019)\". Ticked, they become one citation of several references, \"(Smith, 2020; Lee, 2019)\", as the other reference managers keep it; Convert to Word's own citations splits a citation that holds more references than one Word citation can, and this joins it again. Unticked, they stay separate citations.",
+   "zh": "相邻、之间只有空格的 Word 自带引文，如“(Smith, 2020) (Lee, 2019)”。勾选时合成一条含多个文献的引文“(Smith, 2020; Lee, 2019)”，与其他文献管理软件保存这种引文的方式一致；“转成 Word 自带引文”会拆开一个 Word 引文容纳不下的引文，这里会把它重新合成一条。不勾选则保持分开。"
+  },
+  {
+   "en": "uncited_word",
+   "zh": null
+  },
+  {
+   "en": "References that the document shows only in the bibliography (EndNote's \"Show Only in Bibliography\", Citavi's \"bibliography only\"). Ticked, they go into Word's source list without a citation, and Word's bibliography lists them. Unticked, they are left out.",
+   "zh": "文档中只在参考文献表中显示的文献（EndNote 的“Show Only in Bibliography”、Citavi 的“bibliography only”）。勾选时放进 Word 的源列表但不生成引文，Word 的参考文献表会列出它们。不勾选则不带。"
+  },
+  {
+   "en": "EndNote export (.xml) - leave empty the first time",
+   "zh": "EndNote 导出文件 (.xml) - 第一次留空"
+  },
+  {
+   "en": "*.xml",
+   "zh": null
+  },
+  {
+   "en": "The first run writes a file to import into EndNote. Import it there, export your EndNote library as XML (File > Export), choose that file here, and run again.",
+   "zh": "第一次运行会写出一个导入 EndNote 的文件。在 EndNote 中导入它，把 EndNote 库导出为 XML（File > Export），在这里选这个文件，再运行。"
+  },
+  {
+   "en": "Zotero export (CSL JSON) - optional",
+   "zh": "Zotero 导出文件 (CSL JSON) - 可选"
+  },
+  {
+   "en": "CSL JSON",
+   "zh": null
+  },
+  {
+   "en": "*.json",
+   "zh": null
+  },
+  {
+   "en": "Usually leave it empty: the citations are linked to the items already in your Zotero library through Zotero's database. A CSL JSON export of your library is needed only if the database cannot be used.",
+   "zh": "通常留空：引文会通过 Zotero 的数据库链接到 Zotero 库中已有的条目。只有数据库用不了时，才需要 Zotero 库的 CSL JSON 导出文件。"
+  },
+  {
+   "en": "Word file with Mendeley Cite citations - optional",
+   "zh": "含 Mendeley Cite 引文的 Word 文件 - 可选"
+  },
+  {
+   "en": "*.docx *.docm",
+   "zh": null
+  },
+  {
+   "en": "To link the citations to the references in your Mendeley library, give a Word file in which you inserted them with Mendeley Cite. To import only the references your library lacks, give an export of it under Options (Mendeley: File > Export All > EndNote XML).",
+   "zh": "要把引文链接到 Mendeley 库中的文献，请提供一个用 Mendeley Cite 插入过它们的 Word 文件。要只导入库中缺少的文献，请在“选项”中提供库的导出文件（Mendeley：File > Export All > EndNote XML）。"
+  },
+  {
+   "en": "Second Word file",
+   "zh": "第二个 Word 文件"
+  },
+  {
+   "en": "#1a7f37",
+   "zh": null
+  },
+  {
+   "en": "#9a6700",
+   "zh": null
+  },
+  {
+   "en": "#cf222e",
+   "zh": null
+  },
+  {
+   "en": "wait",
+   "zh": null
+  },
+  {
+   "en": "#57606a",
+   "zh": null
+  },
+  {
+   "en": "What to do",
+   "zh": "要做什么"
+  },
+  {
+   "en": "All files",
+   "zh": "所有文件"
+  },
+  {
+   "en": "Word file",
+   "zh": "Word 文件"
+  },
+  {
+   "en": "Browse…",
+   "zh": "浏览…"
+  },
+  {
+   "en": "*.docx *.docm *.dotx *.dotm",
+   "zh": null
+  },
+  {
+   "en": "Options",
+   "zh": "选项"
+  },
+  {
+   "en": "For Zotero citations:",
+   "zh": "对 Zotero 引文："
+  },
+  {
+   "en": "Zotero tags  ->  EndNote Keywords:",
+   "zh": "Zotero 标签  ->  EndNote Keywords："
+  },
+  {
+   "en": "all tags",
+   "zh": "所有标签"
+  },
+  {
+   "en": "only tags I added myself",
+   "zh": "只要自己加的标签"
+  },
+  {
+   "en": "Zotero collections  ->  EndNote",
+   "zh": "Zotero 分类  ->  EndNote"
+  },
+  {
+   "en": "field",
+   "zh": "字段"
+  },
+  {
+   "en": "Zotero notes (child notes)  ->  EndNote Research Notes",
+   "zh": "Zotero 笔记（子笔记）  ->  EndNote Research Notes"
+  },
+  {
+   "en": "Record numbers only, {#12} (numbered styles only)",
+   "zh": "只写记录号 {#12}（仅用于编号样式）"
+  },
+  {
+   "en": "Leave an empty EndNote bibliography where the old one was",
+   "zh": "在原参考文献表处留一个空的 EndNote 参考文献表"
+  },
+  {
+   "en": "Also write a script that adds the keywords (EndNote, Citavi) as Zotero tags",
+   "zh": "另写一个脚本，把关键词（EndNote、Citavi）加成 Zotero 标签"
+  },
+  {
+   "en": "Reference data in the citations:",
+   "zh": "引文中的文献数据："
+  },
+  {
+   "en": "Mendeley's, linked to your library (recommended)",
+   "zh": "Mendeley 的，链接到文献库（推荐）"
+  },
+  {
+   "en": "this document's, not linked",
+   "zh": "本文档的，不链接"
+  },
+  {
+   "en": "Mendeley export of your library (.xml or .ris):",
+   "zh": "Mendeley 导出文件（文献库，.xml 或 .ris）："
+  },
+  {
+   "en": "EndNote XML or RIS",
+   "zh": "EndNote XML 或 RIS"
+  },
+  {
+   "en": "*.xml *.ris",
+   "zh": null
+  },
+  {
+   "en": "Titles: italics as <i>...</i> (Mendeley Cite prints them in italics)",
+   "zh": "标题：斜体写成 <i>...</i>（Mendeley Cite 排成斜体）"
+  },
+  {
+   "en": "For Zotero citations (in the Mendeley import file):",
+   "zh": "对 Zotero 引文（写进 Mendeley 导入文件）："
+  },
+  {
+   "en": "Zotero tags  ->  keywords:",
+   "zh": "Zotero 标签  ->  关键词："
+  },
+  {
+   "en": "Zotero collections  ->  keywords (\"Zotero collection: A > B\")",
+   "zh": "Zotero 分类  ->  关键词（“Zotero collection: A > B”）"
+  },
+  {
+   "en": "Join Word citations side by side into one citation",
+   "zh": "相邻的 Word 引文合成一条"
+  },
+  {
+   "en": "Zotero database (zotero.sqlite), only if it is not found:",
+   "zh": "Zotero 数据库（zotero.sqlite），仅在找不到时指定："
+  },
+  {
+   "en": "Check only (write no files)",
+   "zh": "只检查（不写任何文件）"
+  },
+  {
+   "en": "Write nothing if any reference differs from the library",
+   "zh": "有文献与库不一致时不写任何文件"
+  },
+  {
+   "en": "Show every difference",
+   "zh": "显示全部差异"
+  },
+  {
+   "en": "Choose a Word file, then click Run.",
+   "zh": "选择一个 Word 文件，然后点“运行”。"
+  },
+  {
+   "en": "Run",
+   "zh": "运行"
+  },
+  {
+   "en": "Open folder",
+   "zh": "打开文件夹"
+  },
+  {
+   "en": "References shown only in the bibliography: carry them over",
+   "zh": "只在参考文献表中显示的文献：一并带过去"
+  },
+  {
+   "en": "Uncited sources in Word's source list: carry them over",
+   "zh": "Word 源列表中未引用的源：一并带过去"
+  },
+  {
+   "en": "For Zotero citations (this file has none, so these are not used):",
+   "zh": "对 Zotero 引文（此文件没有，所以不使用）："
+  },
+  {
+   "en": "File not found: %s",
+   "zh": "找不到文件：%s"
+  },
+  {
+   "en": "This is not a Word file (.docx). Choose the .docx file with the citations.",
+   "zh": "这不是 Word 文件（.docx）。请选择含引文的 .docx 文件。"
+  },
+  {
+   "en": "Checking the file…",
+   "zh": "正在检查文件…"
+  },
+  {
+   "en": "This file could not be checked: %s: %s",
+   "zh": "无法检查此文件：%s：%s"
+  },
+  {
+   "en": "Switched to \"%s\", which fits this file. ",
+   "zh": "已切换到“%s”，它适合这个文件。"
+  },
+  {
+   "en": "Click Run.",
+   "zh": "点“运行”。"
+  },
+  {
+   "en": "Click Run, or read the notes first.",
+   "zh": "点“运行”，或先看看注意事项。"
+  },
+  {
+   "en": "Not ready: see the notes below.",
+   "zh": "还不能运行：见下面的说明。"
+  },
+  {
+   "en": "Choose a Word file first.",
+   "zh": "请先选择一个 Word 文件。"
+  },
+  {
+   "en": "Choose the second Word file.",
+   "zh": "请选择第二个 Word 文件。"
+  },
+  {
+   "en": "Working…",
+   "zh": "正在运行…"
+  },
+  {
+   "en": "Unexpected error: %s: %s",
+   "zh": "意外错误：%s：%s"
+  },
+  {
+   "en": "Done. To link the citations to your Zotero items: import the .json file into Zotero, then click Run again.",
+   "zh": "完成。要让引文链接到 Zotero 条目：把 .json 文件导入 Zotero 后，再点一次“运行”。"
+  },
+  {
+   "en": "Done. To link the citations to your Mendeley references: once Mendeley has them, insert them with Mendeley Cite in a new Word document, save it, choose it as the second file, and click Run again.",
+   "zh": "完成。要让引文链接到 Mendeley 文献：等这些文献进了 Mendeley 库，在一个新的 Word 文档中用 Mendeley Cite 插入它们并保存，把它选作第二个文件，再点一次“运行”。"
+  },
+  {
+   "en": "Done.",
+   "zh": "完成。"
+  },
+  {
+   "en": "The Word file is not written yet: do the steps under \"Next\" above, then run again.",
+   "zh": "Word 文件还没有写出：先做上面“下一步”中的步骤，再运行。"
+  },
+  {
+   "en": "Stopped: see the messages above.",
+   "zh": "已停止：见上面的信息。"
+  },
+  {
+   "en": "%s %s - convert the citations in a Word file\n",
+   "zh": "%s %s - 转换 Word 文件中的引文\n"
+  },
+  {
+   "en": "  1  Convert to EndNote   (from Zotero, Mendeley, Citavi or Word's own citations)",
+   "zh": "  1  转成 EndNote            （来自 Zotero、Mendeley、Citavi 或 Word 自带引文）"
+  },
+  {
+   "en": "  2  Convert to Zotero    (from EndNote, Mendeley, Citavi or Word's own citations)",
+   "zh": "  2  转成 Zotero             （来自 EndNote、Mendeley、Citavi 或 Word 自带引文）"
+  },
+  {
+   "en": "  3  Convert to Mendeley  (from Zotero, EndNote, Mendeley Desktop, Citavi or Word's own citations)",
+   "zh": "  3  转成 Mendeley           （来自 Zotero、EndNote、Mendeley Desktop、Citavi 或 Word 自带引文）"
+  },
+  {
+   "en": "  4  Convert to Word's own citations  (from Zotero, EndNote, Mendeley or Citavi)",
+   "zh": "  4  转成 Word 自带引文      （来自 Zotero、EndNote、Mendeley 或 Citavi）"
+  },
+  {
+   "en": "  5  Show what is in a document",
+   "zh": "  5  显示文档中的内容"
+  },
+  {
+   "en": "  6  Compare the bibliographies of two Word files",
+   "zh": "  6  比较两个 Word 文件的参考文献表"
+  },
+  {
+   "en": "\nType a number from 1 to 6 and press Enter: ",
+   "zh": "\n输入 1 到 6 之间的数字，按回车："
+  },
+  {
+   "en": "Drag the Word file into this window, then press Enter: ",
+   "zh": "把 Word 文件拖进这个窗口，然后按回车："
+  },
+  {
+   "en": "Drag the second Word file into this window, then press Enter: ",
+   "zh": "把第二个 Word 文件拖进这个窗口，然后按回车："
+  },
+  {
+   "en": "To link the citations to the references already in your Mendeley library, drag here a Word file in which you inserted them with Mendeley Cite; otherwise just press Enter: ",
+   "zh": "要把引文链接到 Mendeley 库中已有的文献，请把一个用 Mendeley Cite 插入过它们的 Word 文件拖到这里；否则直接按回车："
+  },
+  {
+   "en": "Should the citations keep this document's reference data instead of linking to your Mendeley references? (Linked, they show Mendeley's data, which may lack types, access dates and italics; kept, Refresh References does not update them.) Type k to keep, or just press Enter to link: ",
+   "zh": "引文是否保留本文档的文献数据，而不链接到 Mendeley 库中的文献？（链接时显示 Mendeley 的数据，可能缺类型、访问日期和斜体；保留时 Refresh References 不会更新它们。）输入 k 保留，或直接按回车链接："
+  },
+  {
+   "en": "Put Zotero tags into the keywords of the Mendeley import file? Type a (all tags) or m (only tags you added yourself), or just press Enter for no: ",
+   "zh": "把 Zotero 标签写进 Mendeley 导入文件的关键词？输入 a（所有标签）或 m（只要自己加的），或直接按回车表示不要："
+  },
+  {
+   "en": "Put Zotero collections into those keywords too? Type y and press Enter, or just press Enter for no: ",
+   "zh": "也把 Zotero 分类写进这些关键词？输入 y 并按回车，或直接按回车表示不要："
+  },
+  {
+   "en": "So that the import file holds only what your Mendeley library lacks, drag here an export of it (Mendeley: File > Export All > EndNote XML); otherwise just press Enter: ",
+   "zh": "要让导入文件只含 Mendeley 库缺少的文献，请把库的导出文件拖到这里（Mendeley：File > Export All > EndNote XML）；否则直接按回车："
+  },
+  {
+   "en": "If you have a library export (EndNote .xml, or Zotero CSL JSON .json), drag it here; otherwise just press Enter: ",
+   "zh": "如果有库的导出文件（EndNote .xml，或 Zotero CSL JSON .json），请拖到这里；否则直接按回车："
+  },
+  {
+   "en": "Put Zotero tags into EndNote Keywords? Type a (all tags) or m (only tags you added yourself), or just press Enter for no: ",
+   "zh": "把 Zotero 标签写进 EndNote Keywords？输入 a（所有标签）或 m（只要自己加的），或直接按回车表示不要："
+  },
+  {
+   "en": "Put Zotero collections into the EndNote Label field? Type y and press Enter, or just press Enter for no: ",
+   "zh": "把 Zotero 分类写进 EndNote 的 Label 字段？输入 y 并按回车，或直接按回车表示不要："
+  },
+  {
+   "en": "Put Zotero notes into EndNote Research Notes? Type y and press Enter, or just press Enter for no: ",
+   "zh": "把 Zotero 笔记写进 EndNote Research Notes？输入 y 并按回车，或直接按回车表示不要："
+  },
+  {
+   "en": "Also write a script that adds the keywords (EndNote, Citavi) as Zotero tags? Type y and press Enter, or just press Enter for no: ",
+   "zh": "另写一个脚本，把关键词（EndNote、Citavi）加成 Zotero 标签？输入 y 并按回车，或直接按回车表示不要："
+  },
+  {
+   "en": "Move Word citations between reference managers.",
+   "zh": "在文献管理软件之间转移 Word 引文。"
+  },
+  {
+   "en": "Run without arguments for a window (or with --console for a step-by-step prompt). Help on one command: citeranto.py to-endnote --help",
+   "zh": "不带参数运行会打开窗口（或用 --console 逐步提问）。某个命令的帮助：citeranto_zh.py to-endnote --help"
+  },
+  {
+   "en": "show program's version number and exit",
+   "zh": "显示版本号并退出"
+  },
+  {
+   "en": "on an unexpected error, show the full Python error (for bug reports)",
+   "zh": "出现意外错误时显示完整的 Python 错误信息（报告问题时用）"
+  },
+  {
+   "en": "Zotero, Mendeley, Citavi or Word citations -> EndNote",
+   "zh": "Zotero、Mendeley、Citavi 或 Word 引文 -> EndNote"
+  },
+  {
+   "en": "the Word file with Zotero, Mendeley, Citavi or Word's own citations",
+   "zh": "含 Zotero、Mendeley、Citavi 或 Word 自带引文的 Word 文件"
+  },
+  {
+   "en": "EndNote XML export of your library (leave it out the first time)",
+   "zh": "EndNote 库的 XML 导出文件（第一次不用给）"
+  },
+  {
+   "en": "EndNote, Mendeley, Citavi or Word citations -> Zotero",
+   "zh": "EndNote、Mendeley、Citavi 或 Word 引文 -> Zotero"
+  },
+  {
+   "en": "the Word file with EndNote (formatted by EndNote), Mendeley, Citavi or Word's own citations",
+   "zh": "含 EndNote（已由 EndNote 排版）、Mendeley、Citavi 或 Word 自带引文的 Word 文件"
+  },
+  {
+   "en": "Zotero \"CSL JSON\" export of your library or a collection (optional; without it, Zotero's database is used)",
+   "zh": "Zotero 库或某个分类的“CSL JSON”导出文件（可选；不给则使用 Zotero 的数据库）"
+  },
+  {
+   "en": "Zotero, EndNote, Mendeley Desktop, Citavi or Word citations -> Mendeley Cite",
+   "zh": "Zotero、EndNote、Mendeley Desktop、Citavi 或 Word 引文 -> Mendeley Cite"
+  },
+  {
+   "en": "the Word file with Zotero, EndNote (formatted by EndNote), Mendeley Desktop, Citavi or Word's own citations",
+   "zh": "含 Zotero、EndNote（已由 EndNote 排版）、Mendeley Desktop、Citavi 或 Word 自带引文的 Word 文件"
+  },
+  {
+   "en": "optional: a Word file with Mendeley Cite citations of your references, to link the citations to them; or an export of your Mendeley library (EndNote XML or RIS), to import only what it lacks",
+   "zh": "可选：一个含这些文献的 Mendeley Cite 引文的 Word 文件，用于把引文链接到它们；或 Mendeley 库的导出文件（EndNote XML 或 RIS），只导入库中缺少的"
+  },
+  {
+   "en": "name of the converted document",
+   "zh": "转换后文档的文件名"
+  },
+  {
+   "en": "check only; write no files",
+   "zh": "只检查；不写任何文件"
+  },
+  {
+   "en": "do not write the document if any reference differs from the library",
+   "zh": "只要有文献与库不一致，就不写文档"
+  },
+  {
+   "en": "leave out the sources in Word's source list that the text does not cite. By default they come along, as Word's bibliography listed them: %s",
+   "zh": "不带 Word 源列表中正文未引用的源。默认会带过去（Word 的参考文献表列出了它们）：%s"
+  },
+  {
+   "en": "as citations shown only in the bibliography",
+   "zh": "作为只在参考文献表中显示的引文"
+  },
+  {
+   "en": "as uncited items of the Zotero bibliography (once your Zotero library has them)",
+   "zh": "作为 Zotero 参考文献表的未引用条目（Zotero 库有它们之后）"
+  },
+  {
+   "en": "in the Mendeley import file (Mendeley Cite cannot list references that are not cited)",
+   "zh": "写进 Mendeley 导入文件（Mendeley Cite 不能列出未被引用的文献）"
+  },
+  {
+   "en": "keep Word's own citations that stand side by side (only spaces between them) apart. By default they are read as one citation of several references, as the other reference managers keep it (to-word splits a citation that holds more references than one Word citation can)",
+   "zh": "相邻的 Word 自带引文（之间只有空格）分开保留。默认读作一条含多个文献的引文，与其他文献管理软件保存这种引文的方式一致（to-word 会拆开一个 Word 引文容纳不下的引文）"
+  },
+  {
+   "en": "also write a script that adds the keywords (EndNote, Citavi) as Zotero tags",
+   "zh": "另写一个脚本，把关键词（EndNote、Citavi）加成 Zotero 标签"
+  },
+  {
+   "en": "Zotero's zotero.sqlite, to link the citations to the items you already have (default: found where Zotero keeps it)",
+   "zh": "Zotero 的 zotero.sqlite，用于把引文链接到库中已有的条目（默认：在 Zotero 存放它的位置查找）"
+  },
+  {
+   "en": "put each reference's Zotero tags (all of them) into the keywords of the Mendeley import file",
+   "zh": "把每篇文献的 Zotero 标签（全部）写进 Mendeley 导入文件的关键词"
+  },
+  {
+   "en": "the same, but only the tags you added yourself, not automatic ones",
+   "zh": "同上，但只要自己加的标签，不要自动标签"
+  },
+  {
+   "en": "put each reference's Zotero collections into the keywords of the Mendeley import file, as \"Zotero collection: A > B\"",
+   "zh": "把每篇文献的 Zotero 分类写进 Mendeley 导入文件的关键词，形如“Zotero collection: A > B”"
+  },
+  {
+   "en": "Zotero's zotero.sqlite, for --tags and --collections (default: found where Zotero keeps it)",
+   "zh": "Zotero 的 zotero.sqlite，用于 --tags 和 --collections（默认：在 Zotero 存放它的位置查找）"
+  },
+  {
+   "en": "do not link the citations to your Mendeley references: they keep the reference data this document has (types, access dates, italics) and Mendeley Cite formats them from it, but Refresh References does not update them, and citing one of them again from your library lists it twice",
+   "zh": "不把引文链接到 Mendeley 库中的文献：它们保留本文档的文献数据（类型、访问日期、斜体），Mendeley Cite 据此排版，但 Refresh References 不会更新它们，从库中再次引用其中某篇会列两次"
+  },
+  {
+   "en": "an export of your Mendeley library (EndNote XML or RIS): the import file then holds only the references it does not have. It can also be given as the second file.",
+   "zh": "Mendeley 库的导出文件（EndNote XML 或 RIS）：导入文件就只含库中没有的文献。也可以作为第二个文件给出。"
+  },
+  {
+   "en": "in the Mendeley import file, titles without italics. By default italics are written as <i>...</i> typed into the title, the only way Mendeley keeps them: Mendeley Cite prints them in italics, but Mendeley's own list shows the tags",
+   "zh": "Mendeley 导入文件中的标题不带斜体。默认把斜体写成标题中的 <i>...</i>，这是 Mendeley 保留斜体的唯一方式：Mendeley Cite 排成斜体，但 Mendeley 自己的列表会显示这些标签"
+  },
+  {
+   "en": "write {#12} instead of {Smith, 2020 #12} (numbered styles only)",
+   "zh": "写 {#12} 而不是 {Smith, 2020 #12}（仅用于编号样式）"
+  },
+  {
+   "en": "leave an empty EndNote bibliography field where the old bibliography was",
+   "zh": "在原参考文献表处留一个空的 EndNote 参考文献表域"
+  },
+  {
+   "en": "put each reference's Zotero tags (all of them) into the EndNote Keywords field",
+   "zh": "把每篇文献的 Zotero 标签（全部）写进 EndNote 的 Keywords 字段"
+  },
+  {
+   "en": "put each reference's Zotero collections (\"A > B\") into an EndNote field (see --collections-field)",
+   "zh": "把每篇文献的 Zotero 分类（“A > B”）写进一个 EndNote 字段（见 --collections-field）"
+  },
+  {
+   "en": "where --collections writes: label (default), notes, or keywords (as \"Zotero collection: A > B\")",
+   "zh": "--collections 写到哪里：label（默认）、notes 或 keywords（形如“Zotero collection: A > B”）"
+  },
+  {
+   "en": "put each reference's Zotero notes (child notes, as plain text) into Research Notes",
+   "zh": "把每篇文献的 Zotero 笔记（子笔记，纯文本）写进 Research Notes"
+  },
+  {
+   "en": "Zotero's zotero.sqlite, for --tags, --collections and --notes (default: found where Zotero keeps it)",
+   "zh": "Zotero 的 zotero.sqlite，用于 --tags、--collections 和 --notes（默认：在 Zotero 存放它的位置查找）"
+  },
+  {
+   "en": "Zotero, EndNote, Mendeley or Citavi citations -> Word's own citations (References > Insert Citation)",
+   "zh": "Zotero、EndNote、Mendeley 或 Citavi 引文 -> Word 自带引文（引用 > 插入引文）"
+  },
+  {
+   "en": ". Word then formats them in its own styles; the references are copies in the document, no longer linked to a reference manager.",
+   "zh": "。之后由 Word 按自己的样式排版；文献是文档中的副本，不再链接文献管理软件。"
+  },
+  {
+   "en": "the Word file with Zotero, EndNote (formatted by EndNote), Mendeley or Citavi citations",
+   "zh": "含 Zotero、EndNote（已由 EndNote 排版）、Mendeley 或 Citavi 引文的 Word 文件"
+  },
+  {
+   "en": "leave out the references shown only in the bibliography (EndNote's \"Show Only in Bibliography\", Citavi's \"bibliography only\"). By default they go into Word's source list, whose sources Word's bibliography lists",
+   "zh": "不带只在参考文献表中显示的文献（EndNote 的“Show Only in Bibliography”、Citavi 的“bibliography only”）。默认放进 Word 的源列表，Word 的参考文献表会列出该列表中的源"
+  },
+  {
+   "en": "show the citations and references in a Word file; change nothing",
+   "zh": "显示 Word 文件中的引文和文献；不做任何修改"
+  },
+  {
+   "en": "Show the citations and references in a Word file; change nothing.",
+   "zh": "显示 Word 文件中的引文和文献；不做任何修改。"
+  },
+  {
+   "en": "the Word file",
+   "zh": "Word 文件"
+  },
+  {
+   "en": "compare the bibliographies and citations of two Word files",
+   "zh": "比较两个 Word 文件的参考文献表和引文"
+  },
+  {
+   "en": "the first Word file, for example the original",
+   "zh": "第一个 Word 文件，例如原文件"
+  },
+  {
+   "en": "the second Word file, for example the converted one",
+   "zh": "第二个 Word 文件，例如转换后的文件"
+  },
+  {
+   "en": "show every difference, not only the first ones",
+   "zh": "显示全部差异，而不只是前面几处"
+  },
+  {
+   "en": "%s %s - %s",
+   "zh": null
+  },
+  {
+   "en": "Stopped: ",
+   "zh": "已停止："
+  },
+  {
+   "en": "Stopped:\n",
+   "zh": "已停止：\n"
+  },
+  {
+   "en": "\nCancelled.",
+   "zh": "\n已取消。"
+  },
+  {
+   "en": "Nothing was written. Run again with --debug and report the output.",
+   "zh": "未写出任何文件。请加 --debug 再运行，并报告输出。"
+  },
+  {
+   "en": "\nPress Enter to close.",
+   "zh": "\n按回车关闭。"
+  },
+  {
+   "en": "  To avoid it: correct these references in Mendeley (Refresh References in Mendeley Cite brings the corrections in); or delete them in Mendeley, run this program on the document without the second file (its import file then holds every reference, written so that Mendeley keeps more), import that file, insert them again into the Mendeley Cite file and run again; or keep this document's data instead (--keep-document-data, \"Keep this document's data\" in the window).",
+   "zh": "  避免的办法：在 Mendeley 中更正这些文献（在 Mendeley Cite 中点 Refresh References 会带入更正）；或在 Mendeley 中删除它们，对文档运行本程序但不给第二个文件（导入文件就会包含每篇文献，并按让 Mendeley 保留更多数据的方式写出），导入这个文件，在 Mendeley Cite 文件中重新插入它们，再运行；或改为保留本文档的数据（--keep-document-data，窗口中的“保留本文档的数据”）。"
+  }
+ ],
+ "patches": [
+  {
+   "en": "def compare(exp, act, fmt, what=('document', 'library')):",
+   "zh": "def compare(exp, act, fmt, what=('文档', '库')):",
+   "count": 1
+  },
+  {
+   "en": "diffs = compare(exp, act, 'xml', ('document', 'Zotero'))",
+   "zh": "diffs = compare(exp, act, 'xml', ('文档', 'Zotero'))",
+   "count": 1
+  },
+  {
+   "en": "'xml', ('document', 'Mendeley'))",
+   "zh": "'xml', ('文档', 'Mendeley'))",
+   "count": 1
+  },
+  {
+   "en": "diffs.append('%s: %s = %s; %s = %s' % (label, A, e or '(empty)', B, a or '(empty)'))",
+   "zh": "diffs.append('%s：%s = %s；%s = %s' % (label, A, e or '（空）', B, a or '（空）'))",
+   "count": 1
+  },
+  {
+   "en": "        add('title', exp['title'], act['title'])",
+   "zh": "        add('标题', exp['title'], act['title'])",
+   "count": 1
+  },
+  {
+   "en": "for f, t in styled_parts(runs)) or 'none'",
+   "zh": "for f, t in styled_parts(runs)) or '无'",
+   "count": 1
+  },
+  {
+   "en": "        add('year', exp['year'], act['year'])",
+   "zh": "        add('年份', exp['year'], act['year'])",
+   "count": 1
+  },
+  {
+   "en": "    for f, label in (('tertiary-title', 'series'), ('volume', 'volume'), ('number', 'issue or number'),\n                     ('pages', 'pages'), ('edition', 'edition or version'), ('publisher', 'publisher'),\n                     ('pub-location', 'place'), ('work-type', 'type of work'), ('section', 'section')):",
+   "zh": "    for f, label in (('tertiary-title', '丛书'), ('volume', '卷'), ('number', '期或编号'),\n                     ('pages', '页码'), ('edition', '版本'), ('publisher', '出版者'),\n                     ('pub-location', '出版地'), ('work-type', '作品类型'), ('section', '部分')):",
+   "count": 1
+  },
+  {
+   "en": "parts or 'none',",
+   "zh": "parts or '无',",
+   "count": 1
+  },
+  {
+   "en": "' and '.join(sorted(reader.others))",
+   "zh": "'、'.join(sorted(reader.others))",
+   "count": 1
+  },
+  {
+   "en": "', '.join('%d by %s' % (n, h) for h, n in hows.items()) or 'none'",
+   "zh": "'，'.join('%s %d 条' % (h, n) for h, n in hows.items()) or '无'",
+   "count": 1
+  },
+  {
+   "en": "have or '(none)'",
+   "zh": "have or '（无）'",
+   "count": 1
+  },
+  {
+   "en": "'%s.' % plural(n_diff, 'reference differs', 'references differ')",
+   "zh": "'%s。' % plural(n_diff, 'reference differs', 'references differ')",
+   "count": 1
+  },
+  {
+   "en": "' (found by %s)' % ', '.join(\n            '%s %d' % (h, n) for h, n in sorted(hows.items(), key=lambda x: -x[1]))",
+   "zh": "' (found by %s)' % '，'.join(\n            '%s %d 条' % (h, n) for h, n in sorted(hows.items(), key=lambda x: -x[1]))",
+   "count": 1
+  },
+  {
+   "en": "('collections -> %s' % {'label'",
+   "zh": "('分类 -> %s' % {'label'",
+   "count": 1
+  },
+  {
+   "en": "' and '.join(sorted({{'endnote': 'EndNote citations', 'mendeley-cite': 'Mendeley Cite'}",
+   "zh": "'和 '.join(sorted({{'endnote': 'EndNote citations', 'mendeley-cite': 'Mendeley Cite 引文'}",
+   "count": 1
+  },
+  {
+   "en": "' (%s)' % '; '.join(\n        '%d %s' % (n, h) for h, n in sorted(hows.items(), key=lambda x: -x[1])) if hows else ''))",
+   "zh": "' (%s)' % '；'.join(\n        '%s %d 条' % (h, n) for h, n in sorted(hows.items(), key=lambda x: -x[1])) if hows else ''))",
+   "count": 1
+  },
+  {
+   "en": "    log('  With Mendeley\\'s data the bibliography will show: %s.' % '; '.join(\n            '%s for %s' % (MENDELEY_SHOWS_SHORT[k], plural(len(v), 'reference'))",
+   "zh": "    log('  With Mendeley\\'s data the bibliography will show: %s.' % '；'.join(\n            '%s（%s）' % (MENDELEY_SHOWS_SHORT[k], plural(len(v), 'reference'))",
+   "count": 1
+  },
+  {
+   "en": "', '.join('%s %d' % (h, n) for h, n in sorted(\n                    hows.items(), key=lambda x: -x[1]))) if g_in else ''",
+   "zh": "'，'.join('%s %d 条' % (h, n) for h, n in sorted(\n                    hows.items(), key=lambda x: -x[1]))) if g_in else ''",
+   "count": 1
+  },
+  {
+   "en": "        names = {'JournalArticle': 'Journal Article', 'ArticleInAPeriodical': 'Article in a Periodical',\n                 'BookSection': 'Book Section', 'ConferenceProceedings': 'Conference Proceedings',\n                 'DocumentFromInternetSite': 'Document From Internet Site', 'ElectronicSource': 'Electronic Source',\n                 'SoundRecording': 'Sound Recording', 'Misc': 'Miscellaneous'}",
+   "zh": "        names = {'JournalArticle': '期刊文章', 'ArticleInAPeriodical': '期刊中的文章（Article in a Periodical）',\n                 'BookSection': '书籍部分', 'ConferenceProceedings': '会议记录（Conference Proceedings）',\n                 'DocumentFromInternetSite': '网站上的文档（Document From Internet Site）',\n                 'ElectronicSource': '电子源（Electronic Source）', 'SoundRecording': '录音', 'Misc': '杂项',\n                 'Book': '书籍', 'Report': '报告', 'InternetSite': '网站', 'Film': '电影（Film）', 'Patent': '专利',\n                 'Case': '案例（Case）', 'Art': '艺术（Art）', 'Performance': '表演（Performance）',\n                 'Interview': '采访（Interview）'}",
+   "count": 1
+  },
+  {
+   "en": "so they get the nearest one: %s.' % '; '.join(\n            '%s (%s) as \"%s\"%s' %",
+   "zh": "so they get the nearest one: %s.' % '；'.join(\n            '%s（%s 篇）作为“%s”%s' %",
+   "count": 1
+  },
+  {
+   "en": "so they are left out: %s.' % '; '.join(\n            '%s (%s)' % (WORD_VAR_NAMES.get(k, k), plural(len(gs), 'reference'))",
+   "zh": "so they are left out: %s.' % '；'.join(\n            '%s（%s）' % (WORD_VAR_NAMES.get(k, k), plural(len(gs), 'reference'))",
+   "count": 1
+  },
+  {
+   "en": "' or '.join(n for n, e in zip(names, (A, B)) if not e)",
+   "zh": "' 或 '.join(n for n, e in zip(names, (A, B)) if not e)",
+   "count": 1
+  },
+  {
+   "en": "for value, text in (('none', 'none'), ('all', 'all tags'), ('mine', 'only tags I added myself')):",
+   "zh": "for value, text in (('none', '无'), ('all', 'all tags'), ('mine', 'only tags I added myself')):",
+   "count": 2
+  }
+ ]
+}

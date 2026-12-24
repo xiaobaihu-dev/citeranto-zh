@@ -1,0 +1,228 @@
+Citeranto - 全部命令与选项说明
+==============================
+
+启动
+----
+  双击 citeranto_zh.exe                  打开窗口（Windows；带 Citeranto 图标的那个文件）
+  把 Word 文件拖到 citeranto_zh.exe 上    带着这个文件打开窗口
+  双击 start_citeranto_zh.pyw            也能打开窗口（Windows，不出现黑色命令行窗口）
+  py citeranto_zh.py                      打开窗口
+  py citeranto_zh.py Draft.docx           带着这个文件打开窗口（只写一个 Word 文件时）
+  py citeranto_zh.py --console            改为在命令行中一步步提问
+  py citeranto_zh.py --help               列出全部命令
+  py citeranto_zh.py to-endnote --help    列出某个命令的全部选项
+  py citeranto_zh.py --version            显示版本
+
+  "py" 是 Windows 上的 Python 启动器；macOS 和 Linux 上改写成 "python3"。
+  在放着 citeranto_zh.py 和 Word 文件的文件夹里运行命令，或写出完整路径。
+  路径中有空格时加英文双引号："C:\My papers\Draft.docx"。
+  工具从不修改原文件，只在旁边写新文件（见“写出的文件”）。
+  命令要在 C:\Citeranto> 这样的提示符后输入；如果程序正在提问（如“输入 1 到 6 之间的数字”），
+  先按 Ctrl+C 退出。
+
+  在窗口里，选好 Word 文件就能看到它的内容：“Word 文件”下面一行说明有哪种引文、所选任务
+  能否运行（绿色：可以；橙色：可以，但有提示；红色：按现状不行）。下方的框里是详细说明，
+  包括可能的原因和做法。如果文件只适合 EndNote 与 Zotero 之间的另一个方向，窗口会自动
+  切换过去。文件里没有 Zotero 引文时，Zotero 相关选项变灰。点“运行”之前不会写出任何文件。
+
+
+to-endnote   Zotero、Mendeley、Citavi 或 Word 自带引文 -> EndNote
+------------------------------------------------------------
+  py citeranto_zh.py to-endnote 文档 [EndNote导出] [选项]
+
+  文档          含 Zotero、Mendeley、Citavi 或 Word 自带引文的 Word 文件（.docx 或 .docm）
+  EndNote导出   EndNote 库的 XML 导出（File > Export，类型 XML）。第一次运行时不写。
+
+  分两次运行：
+    1. py citeranto_zh.py to-endnote Draft.docx
+       写出 Draft_EndNote_import.xml，这时还不写 Word 文件（其中的引文要用 EndNote 导入时
+       给这些文献编的记录号）。在 EndNote 中：File > Import > File，选它，
+       Import Option 选 "EndNote generated XML"，Duplicates 选 "Import All"。
+       再 File > Export，类型 XML，导出整个库（至少包括文档引用的全部文献）。
+    2. py citeranto_zh.py to-endnote Draft.docx library.xml
+       写出 Draft_EndNote.docx，里面是 {Smith, 2020 #12} 这样的 EndNote 临时引文。
+       在打开该库的情况下用 Word 打开它，点 EndNote > Update Citations and Bibliography。
+  如果全部文献已在库中，可以跳过第 1 步。
+
+  选项
+  --tags                    把每条文献的 Zotero 标签（全部）写进 EndNote 的 Keywords 字段
+  --manual-tags             同上，但只要自己加的标签（不含导入时自动带来的）。
+                            --tags 和 --manual-tags 二选一。
+  --collections             把文献所在的 Zotero 分类（如 "Thesis > Chapter 2"）写进 EndNote 的
+                            一个字段，默认是 Label
+  --collections-field X     --collections 写到哪里：label（默认）、notes，或 keywords
+                            （写成 "Zotero collection: Thesis > Chapter 2"）
+  --notes                   把每条文献的 Zotero 子笔记以纯文本写进 Research Notes
+  --zotero-db 文件          Zotero 的数据库 zotero.sqlite；--tags、--manual-tags、--collections、
+                            --notes 要用。只有找不到时才需要写（工具先按 Zotero 设置里的位置找，
+                            再找主目录下的 Zotero 文件夹）。
+  --record-only             写 {#12} 而不是 {Smith, 2020 #12}。只用于数字编号样式。
+  --place-bibliography      在原参考文献表的位置留一个空的 EndNote 参考文献表
+  --no-uncited              不带 Word 源列表中正文未引用的源（默认带过去，只在参考文献表中显示：
+                            {Smith, 2020 #12@@hidden}）
+  --no-join                 之间只有空格的相邻 Word 引文分开保留（默认合成一条含多个文献的引文）
+  --check                   只检查，不写任何文件
+  --strict                  只要有一条文献与库中记录不一致，就不写文档
+  --out 文件                转换后文档的文件名（默认：文档名_EndNote.docx）
+  --debug                   出现意外错误时显示完整的 Python 错误信息（报告问题时用）
+
+  标签、分类和笔记写在第 1 步的导入文件里，所以这些选项要在第 1 步加上。
+
+  例：
+    py citeranto_zh.py to-endnote Draft.docx --manual-tags --collections --notes
+
+
+to-zotero   EndNote、Mendeley、Citavi 或 Word 自带引文 -> Zotero
+-----------------------------------------------------------
+  py citeranto_zh.py to-zotero 文档 [Zotero导出] [选项]
+
+  文档          含 EndNote 引文（已由 EndNote 排版，不是 {Smith, 2020 #12} 这样的临时引文）、
+                Mendeley、Citavi 或 Word 自带引文的 Word 文件
+  Zotero导出    可选，通常不需要：Zotero 库或某个分类的 "CSL JSON" 导出，代替 Zotero 数据库使用
+                （见 --zotero-db）
+
+  写出 Draft_Zotero.docx。用 Word 打开，点 Zotero > Refresh。每条引文自带数据，立即可用。
+  同时在 Zotero 库（我的文库和群组文库）里查找每条文献：读取 Zotero 数据库的副本，按 DOI、
+  标题加年份或上次导入的标记查找；找到的文献，其引文直接链接到那些 Zotero 条目。Zotero 里没有
+  的文献写进 Draft_Zotero_import.json：在 Zotero 中“文件 > 导入…”它，再运行一次 to-zotero，
+  它们也会被链接。文件里只有缺少的文献，所以导入不会产生重复条目。
+  EndNote 不把 Abstract、Notes 和 Research Notes 存进 Word 文档，来自 EndNote 引文的文献
+  不带这些字段。
+
+  选项
+  --zotero-db 文件  Zotero 的 zotero.sqlite，找不到时指定（工具先按 Zotero 设置里的位置找，
+                  再找主目录下的 Zotero 文件夹）。读取的是副本，Zotero 可以开着，数据库不会被改动。
+  --tags          另写 Draft_Zotero_tags.js：把关键词（EndNote、Citavi）加成 Zotero 标签的脚本。
+                  导入 .json 文件后，在 Zotero 中选“工具 > 开发者 > 执行 JavaScript”，
+                  粘贴整个文件，点“执行”。
+  --no-uncited    不带 Word 源列表中正文未引用的源（默认带过去：Zotero 库有它们之后，
+                  作为 Zotero 参考文献表的未引用条目）
+  --no-join       之间只有空格的相邻 Word 引文分开保留（默认合成一条含多个文献的引文）
+  --check         只检查，不写任何文件
+  --strict        只要有一条文献与库中记录不一致，就不写文档
+  --out 文件      转换后文档的文件名（默认：文档名_Zotero.docx）
+  --debug         出现意外错误时显示完整的 Python 错误信息
+
+  例：
+    py citeranto_zh.py to-zotero Draft_EndNote.docx --tags
+
+
+to-mendeley   Zotero、EndNote、Mendeley Desktop、Citavi 或 Word 自带引文 -> Mendeley Cite
+------------------------------------------------------------------------------
+  py citeranto_zh.py to-mendeley 文档 [MENDELEY文件] [选项]
+
+  文档           含 Zotero、EndNote（已由 EndNote 排版）、Mendeley Desktop、Citavi 或
+                 Word 自带引文的 Word 文件
+  MENDELEY文件   可选：含这些文献的 Mendeley Cite 引文的 Word 文件（在新文档里用
+                 Mendeley Cite 插入一次并保存）。引文会链接到这些 Mendeley 文献，按 DOI
+                 或标题加年份查找。
+                 或：Mendeley 库的导出（File > Export All > EndNote XML，或 RIS）；
+                 导入文件就只放库里没有的文献。
+
+  写出 Draft_Mendeley.docx，供 Mendeley Cite（Mendeley 的 Word 加载项）使用：每条引文都是自带数据的
+  Mendeley Cite 引文，参考文献表是 Mendeley Cite 的参考文献表，二者在 Mendeley Cite 重新排版前保留原文字。
+  Word 中：引用 > Mendeley Cite；在 Citation Settings 里选样式（文件设为 APA 第 7 版）。
+  同时写出 Draft_Mendeley_import.xml（EndNote XML），存放没有链接到 Mendeley 库的文献。
+  Mendeley Reference Manager 中：+ Add references > Import library > EndNote XML。给出 Mendeley 库的导出时
+  （见 MENDELEY文件 和 --mendeley-export），它只放库里没有的文献，导入不会重复。
+  Mendeley 不能读 .json 文件。
+  文档里已有的 Mendeley Cite 引文保持不变；Mendeley Desktop 引文沿用其 Mendeley 编号。
+  导入文件按 Mendeley 能保留的内容来写：数据集和软件写成网页（Mendeley 没有这两种类型，作为 Generic 时
+  Nature 样式会印成预印本），编辑书写成带编者的书，不写访问日期（Mendeley 会把网页的访问日期读成卷和期），
+  字段不超过 Mendeley 的长度上限（超出时它会丢掉整条记录）。链接后的引文用 Mendeley 的数据；运行会列出
+  这会让参考文献表变成什么样。
+
+  选项
+  --tags            把每条文献的全部 Zotero 标签写进导入文件的关键词
+  --manual-tags     同上，但只要自己加的标签
+  --collections     把每条文献所在的 Zotero 分类以 "Zotero collection: Thesis > Chapter 2" 写进这些关键词
+  --mendeley-export 文件  MENDELEY文件 用于链接时，另给 Mendeley 库的导出（EndNote XML 或 RIS）：
+                    导入文件只放库里没有的文献
+  --keep-document-data  不链接：引文保留本文档的文献数据（类型、访问日期、斜体）。Refresh References 不会
+                    更新它们；从库里再次引用其中某条会列两次
+  --plain-titles    导入文件里的标题不带斜体。默认把斜体写成标题里的 <i>...</i>：
+                    Mendeley Cite 排成斜体，但 Mendeley 自己的列表会显示标签
+  --zotero-db 文件  找不到时指定 Zotero 的 zotero.sqlite（--tags、--manual-tags、--collections 需要）
+  --no-uncited      不带 Word 源列表中正文未引用的源（默认写进导入文件；Mendeley Cite 不能列出未引用的文献）
+  --no-join         之间只有空格的相邻 Word 引文分开保留（默认合成一条含多个文献的引文）
+  --check           只检查，不写文件
+  --strict          文档与 MENDELEY文件 中的文献有不一致时不写文档
+  --out 文件        转换后文档的文件名（默认：文档名_Mendeley.docx）
+  --debug           出现意外错误时显示完整的 Python 错误信息
+
+  例：
+    py citeranto_zh.py to-mendeley Draft.docx
+    py citeranto_zh.py to-mendeley Draft.docx Library.xml
+    py citeranto_zh.py to-mendeley Draft.docx 用MendeleyCite插入过的.docx --mendeley-export Library.xml
+    py citeranto_zh.py to-mendeley Draft.docx 用MendeleyCite插入过的.docx --keep-document-data
+
+
+to-word   Zotero、EndNote、Mendeley 或 Citavi 引文 -> Word 自带引文
+------------------------------------------------------------------
+  py citeranto_zh.py to-word 文档 [选项]
+
+  文档   含 Zotero、EndNote（已由 EndNote 排版）、Mendeley 或 Citavi 引文的 Word 文件
+
+  写出 文档名_Word.docx：Word 引文（引用 > 插入引文）、文档源列表中的文献（引用 > 管理源）和
+  Word 的参考文献表。在 Word 中打开它，在“引用 > 样式”中选样式（已选中时：Ctrl+A，再按 F9）。
+  Word 只有 17 种源类型和十来种样式；摘要、关键词、丛书、期刊缩写和标题中的斜体不会保留，
+  文献也不再与文献管理软件链接。运行时会列出每条文献丢失的内容。
+
+  选项
+  --no-uncited   不带只在参考文献表中显示的文献（默认放进 Word 的源列表，Word 的参考文献表会列出）
+  --check        只检查，不写文件
+  --out 文件     转换后文档的文件名（默认：文档名_Word.docx）
+  --debug        出现意外错误时显示完整的 Python 错误信息
+
+  例：
+    py citeranto_zh.py to-word Draft.docx
+
+
+compare   比较两个 Word 文件的参考文献表和引文
+--------------------------------------------
+  py citeranto_zh.py compare 文档 另一文档 [--all]
+
+  文档        第一个 Word 文件，如原稿
+  另一文档    第二个 Word 文件，如 EndNote 或 Zotero 排版后的转换结果
+  --all       列出全部差异，而不只是前几处
+  --debug     出现意外错误时显示完整的 Python 错误信息
+
+  写出 文档名_compare.txt（每次运行覆盖）。
+
+  例：
+    py citeranto_zh.py compare Draft.docx Draft_EndNote.docx
+
+
+inspect   查看 Word 文件中有什么
+------------------------------
+  py citeranto_zh.py inspect 文档
+
+  列出找到的引文、参考文献表和文献，以及修订模式（Track Changes）、引文未更新（附可能原因
+  和做法）、本工具不能读取的软件的引文等问题。不写任何文件。
+  --debug     出现意外错误时显示完整的 Python 错误信息
+
+
+写出的文件（写在 Word 文件旁边；不会覆盖已有文件，而是加 _2、_3 ……）
+--------------------------------------------------------------------
+  Draft_EndNote_import.xml          to-endnote 第 1 步：导入 EndNote
+  Draft_EndNote.docx                to-endnote 第 2 步：转换后的文档
+  Draft_EndNote_report.txt          to-endnote：做了什么、需要检查什么
+  Draft_EndNote_journal_terms.txt   to-endnote：给 EndNote 期刊术语表用的期刊缩写
+  Draft_Zotero.docx                 to-zotero：转换后的文档
+  Draft_Zotero_import.json          to-zotero：要导入 Zotero 的文献
+  Draft_Zotero_tags.js              to-zotero --tags：加标签的脚本
+  Draft_Zotero_report.txt           to-zotero：做了什么、需要检查什么
+  Draft_Mendeley.docx               to-mendeley：转换后的文档
+  Draft_Mendeley_import.xml         to-mendeley：要导入 Mendeley 的文献（EndNote XML）
+  Draft_Mendeley_report.txt         to-mendeley：做了什么、需要检查什么
+  Draft_Word.docx                   to-word：转换后的文档
+  Draft_Word_report.txt             to-word：做了什么、需要检查什么
+  Draft_compare.txt                 compare：完整的比较结果
+
+
+退出码（写脚本时用）
+--------------------
+  0   完成
+  3   to-endnote 第 1 步完成：把文件导入 EndNote，再做第 2 步
+  1   已停下；提示信息会说明原因和做法
+  2   命令写错了

@@ -1,0 +1,7 @@
+exit 3 | citeranto_zh.py 不在此文件所在的文件夹中： <work>/launch / 请把这两个文件放在同一文件夹。
+exit 3 | 窗口无法打开：这个 Python 没有 tkinter（Tk），或者没有屏幕。 / 请从 python.org 安装 Python（保持勾选“tcl/tk and IDLE”），或运行“py citeranto_zh.py --console”。
+citeranto_zh.exe present: True
+start_citeranto_zh.command present: True
+tools/launcher/launcher.c present: True
+tools/launcher/citeranto.ico present: True
+citeranto_zh.exe is a Windows program: True | holds all 7 sizes of the icon: True | starter version 1.1.0: True

@@ -1,0 +1,65 @@
+compiled: True
+--- double-click (.pyw files open with Python)
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto_zh.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- a Word file dropped onto it (Explorer quotes the path)
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto_zh.pyw | arguments: "D:\My papers\论文 draft (2).docx" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- .pyw files open in an editor, not Python: the "pyw" launcher
+asks which program opens .pyw files: C:\Program Files\Editor\editor.exe
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- started from a console without quotes, with a file; no .pyw program
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" D:\a.docx | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- Python started through the .pyw program quits at once: the next ways are tried
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto_zh.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pythonw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- every way quits at once: the user is told what was tried
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto_zh.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pythonw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+message box [Citeranto] OK: Citeranto 无法启动 Python。尝试过：
+- 打开 .pyw 文件的程序：已启动，但立即退出（退出代码 1）
+- pyw.exe（Python 启动器）：已启动，但立即退出（退出代码 101）
+- pythonw.exe：已启动，但立即退出（退出代码 1）
+
+请改为双击 start_citeranto_zh.pyw。要看 Python 的错误信息，请打开“命令提示符”，输入：
+
+py "<folder>\start_citeranto_zh.pyw"
+exit code 1
+--- start_citeranto_zh.pyw showed its own message (exit code 3): nothing more
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto_zh.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+exit code 1
+--- no Python; the user clicks Yes
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+start pythonw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+message box [Citeranto] Yes/No: Citeranto 需要 Python 3.8 或更高版本，但这台电脑上没有找到 Python。
+
+现在打开 Python 下载页面吗？安装 Python 后，再双击 citeranto_zh.exe。
+  clicked: Yes
+start https://www.python.org/downloads/ | arguments: (none) | folder: (none) | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 1
+--- no Python; the user clicks No
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+start pythonw.exe | arguments: "<folder>\start_citeranto_zh.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+message box [Citeranto] Yes/No: Citeranto 需要 Python 3.8 或更高版本，但这台电脑上没有找到 Python。
+
+现在打开 Python 下载页面吗？安装 Python 后，再双击 citeranto_zh.exe。
+  clicked: No
+exit code 1
+--- start_citeranto_zh.pyw is not next to it (e.g. opened inside the .zip)
+message box [Citeranto] OK: start_citeranto_zh.pyw 不在 citeranto_zh.exe 旁边。
+
+请把 citeranto_zh.exe、start_citeranto_zh.pyw 和 citeranto_zh.py 放在同一文件夹。如果是在 .zip 文件里打开的 citeranto_zh.exe，请先解压（右键点它 > 全部解压缩），再双击新文件夹中的 citeranto_zh.exe。
+exit code 1

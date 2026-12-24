@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "如果使用了本软件，请按以下信息引用。"
+type: software
+title: Citeranto（中文版）
+abstract: "本软件用于将 Word 文档中的引文在 Zotero、EndNote、Mendeley 和 Word 自带格式之间互相转换。转换后的引文仍可编辑，并可链接到用户自己的文献库。"
+version: 0.17.4
+date-released: "2026-12-23"
+authors:
+  - family-names: Hu
+    given-names: Xiaobai
+repository-code: "https://github.com/xiaobaihu-dev/citeranto-zh"
+license: MIT
+keywords:
+  - 引文
+  - 参考文献
+  - Zotero
+  - EndNote
+  - Mendeley
+  - Microsoft Word

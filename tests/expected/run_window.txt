@@ -1,0 +1,10 @@
+tasks: 转成 EndNote | 转成 Zotero | 转成 Mendeley | 转成 Word 自带引文 | 比较两个 Word 文件的参考文献表 | 逐篇列出 Word 文件中的文献
+line: 2 条 Zotero 引文；没有参考文献表。可以了：点“运行”。
+转成 EndNote: 无 | 所有标签 | 只要自己加的标签 | Zotero 分类  ->  EndNote | Zotero 笔记（子笔记）  ->  EndNote Research Notes | 只写记录号 {#12}（仅用于编号样式） | 在原参考文献表处留一个空的 EndNote 参考文献表 | 只检查（不写任何文件） | 有文献与库不一致时不写任何文件
+转成 Zotero: 另写一个脚本，把关键词（EndNote、Citavi）加成 Zotero 标签 | 只检查（不写任何文件） | 有文献与库不一致时不写任何文件
+转成 Mendeley: Mendeley 的，链接到文献库（推荐） | 本文档的，不链接 | 标题：斜体写成 <i>...</i>（Mendeley Cite 排成斜体） | 无 | 所有标签 | 只要自己加的标签 | Zotero 分类  ->  关键词（“Zotero collection: A > B”） | 只检查（不写任何文件） | 有文献与库不一致时不写任何文件
+转成 Word 自带引文: 只检查（不写任何文件）
+比较两个 Word 文件的参考文献表: 显示全部差异
+逐篇列出 Word 文件中的文献:
+no text or note of the window addresses the reader directly: True
+after a run: 完成。 | 只检查（--check）：导入文件（所有被引用的文献）将含 3 篇文献；未写出任何文件。

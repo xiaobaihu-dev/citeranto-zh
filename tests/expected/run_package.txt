@@ -1,0 +1,7 @@
+package.py --check: exit 0
+Written: citeranto-zh.zip
+  checked: files, links, start file and launcher, --version
+citeranto-zh.zip: citeranto_zh.exe, citeranto_zh.py, start_citeranto_zh.pyw, start_citeranto_zh.command, README.md, COMMANDS.zh-CN.txt, LICENSE
+  to-endnote: exit 3 | 报告已保存：Draft_EndNote_report.txt
+  to-word: exit 0 | 报告已保存：Draft_Word_report.txt
+written: Draft_EndNote_import.xml, Draft_Word.docx

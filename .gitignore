@@ -1,0 +1,31 @@
+# test work folders and Python caches
+tests/_work/
+tests/samples/
+__pycache__/
+*.pyc
+
+# files the tool writes next to documents; keep personal documents out of the repository
+# (a file of the same name already there gets _2, _3 ...: Draft_Zotero_import_2.json)
+*_EndNote*.docx
+*_EndNote_import*.xml
+*_EndNote_report*.txt
+*_EndNote_journal_terms*.txt
+*_Zotero*.docx
+*_Zotero_import*.json
+*_Zotero_report*.txt
+*_Zotero_tags*.js
+*_Mendeley*.docx
+*_Mendeley_import*.xml
+*_Mendeley_report*.txt
+*_Word*.docx
+*_Word_report*.txt
+*_compare*.txt
+*.docx
+!tests/**/*.docx
+!tests/expected/*.txt
+citeranto_probe.xml
+citeranto_probe.ris
+citeranto_probe.bib
+
+# the packages tools/package.py makes
+dist/
